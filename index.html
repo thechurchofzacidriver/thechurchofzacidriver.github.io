@@ -66,7 +66,7 @@ h1{font-size:clamp(4rem,11vw,8.5rem);line-height:1.35;font-weight:900}
 .books>h2{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;margin-bottom:34px}
 .entry{--c:var(--poppy);--a:var(--lemon);--rest:-30deg;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,72px);align-items:start;margin-bottom:72px}
 .entry[data-art=orbit]{--c:var(--ink);--a:var(--sky);--rest:26deg}
-.niche{--w:clamp(180px,22vw,252px);display:grid;place-items:center;aspect-ratio:1/.95;border-radius:50% 50% 36px 36px;background:var(--lemon);position:relative}
+.niche{--w:clamp(180px,22vw,252px);position:sticky!important;top:28px;display:grid;place-items:center;aspect-ratio:1/.95;border-radius:50% 50% 36px 36px;background:var(--lemon);position:relative}
 .entry[data-art=orbit] .niche{background:var(--mint)}
 .niche::after{content:"";position:absolute;left:9%;right:9%;height:14px;border-radius:99px;background:var(--ink);top:calc(50% + var(--w)*.72 - 3px)}
 .niche .slot{z-index:1}
@@ -79,7 +79,7 @@ h1{font-size:clamp(4rem,11vw,8.5rem);line-height:1.35;font-weight:900}
 .go:hover{translate:0 -2px;box-shadow:0 8px 0 var(--ink)}.go:active{translate:0 4px;box-shadow:0 2px 0 var(--ink)}
 .about{margin-top:26px;max-width:36em}.about summary{cursor:pointer;display:inline-flex;align-items:center;gap:12px;min-height:46px;padding:0 22px;border-radius:99px;background:#e5f4ff;font-weight:800;list-style:none}
 .about summary::-webkit-details-marker{display:none}.about summary::after{content:"+";font-size:1.4rem;line-height:1}.about[open] summary::after{content:"−"}
-.about p{margin:14px 0 0}
+.about p{margin:10px 0 0}.about h4{margin:24px 0 0;font-size:1.12rem;font-weight:900;color:var(--deep)}.about ul{margin:10px 0 0;padding-inline-start:1.2em}.about li{margin-bottom:6px}.about li::marker{color:var(--poppy)}
 .more{display:flex;gap:8px 26px;flex-wrap:wrap;margin-top:26px;border-top:2px dashed #c3ccd8;padding-top:12px}
 .more a{min-height:44px;display:inline-flex;align-items:center;color:var(--mut);text-underline-offset:6px}.more a:hover{color:var(--deep)}
 .js [data-reveal]{opacity:0;translate:0 34px;transition:opacity .7s var(--out),translate .9s var(--out)}
@@ -125,7 +125,7 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 .entry,.why .w{grid-template-columns:1fr}.entry:nth-of-type(even) .niche{order:0}
 .entry{--rest:-18deg}.entry[data-art=orbit]{--rest:16deg}
 .niche{--w:min(52vw,220px);width:min(100%,440px);margin-inline:auto}
-.why h2{position:static}.books{padding-block:60px 8px}}
+.why h2{position:static}.niche{position:relative!important;top:0}.books{padding-block:60px 8px}}
 @media(max-height:620px) and (min-width:801px){.hero{min-height:560px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.js [data-reveal]{opacity:1;translate:none}.sun{translate:none}.slot.hot,.slot:focus-visible{--lift:0px;--rx:0deg}}
 @media print{.cue,.stage,.niche{display:none}.js [data-reveal]{opacity:1}}
@@ -154,9 +154,25 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 <h3>نابرابری، زمین، مسکن، مالیات</h3>
 <p class="desc">چرا زحمت ما فقیرمان می‌کند و دارایی دیگران ثروتمندشان؟ کتابی تطبیقی با آیینه‌ی ایران.</p>
 <a class="go" href="https://thechurchofzacidriver.github.io/inequality-book/">خواندن کتاب</a>
-<details class="about"><summary>درباره‌ی کتاب</summary><p>این کتاب می‌خواهد بداند فاصله‌ی مزد کسی که کار می‌کند و گران شدن ملکی که کسی دارد از کجا می‌آید و چه چیزی می‌تواند آن را کم کند. پاسخی که فصل به فصل دنبالش می‌رود این است که بخش بزرگی از این نابرابری سرنوشت نیست؛ قاعده‌هایی آن را ساخته‌اند که می‌شود از نو نوشت.</p>
-<p>خواننده‌ی اول آن کسی است که این قاعده‌ها روی زندگی‌اش اجرا می‌شود: مستأجر، خانواده‌ای که در صف زمین است و مالک کوچک. سیاست‌گذار هم ابزارهایی در کادر پایان فصل‌ها می‌یابد.</p>
-<p>هفت فصل از دیدن نابرابری آغاز می‌کند، به زمین، سرپناه، مالیات، زمین دولتی و تأمین مالی خانه می‌رسد و در پایان ابزارها را به ترتیب می‌چیند. هر فصل آیینه‌ای رو به ایران دارد.</p></details>
+<details class="about"><summary>درباره‌ی کتاب</summary><h4>پرسش کتاب</h4>
+<p>چرا زحمت ما فقیرمان می‌کند و دارایی دیگران ثروتمندشان؟ کسی که هر سال سر تمدید اجاره‌نامه می‌نشیند این پرسش را لازم نیست از کتابی بیاموزد. مزدش بالا رفته، بیشتر هم کار کرده، و با این همه خانه از او دورتر شده است. در همان سال‌ها ملکی که کسی داشته و دست به آن نزده، گران‌تر شده است. کتاب می‌خواهد بداند فاصله‌ی این دو از کجا می‌آید و چه چیزی می‌تواند آن را کم کند.</p>
+<p>پاسخی که فصل به فصل دنبالش می‌رود این است که بخش بزرگی از این نابرابری سرنوشت نیست. آن را قاعده‌هایی ساخته‌اند درباره‌ی این‌که کجا می‌شود خانه ساخت، چه کسی سود گران شدن زمین را می‌گیرد، مستأجر تا کی می‌تواند بماند و از چه چیزی مالیات گرفته می‌شود. قاعده را آدم‌ها نوشته‌اند و می‌شود از نو نوشت.</p>
+<h4>برای کیست</h4>
+<p>خواننده‌ی اول کسی است که این قاعده‌ها روی زندگی‌اش اجرا می‌شود: مستأجر، خانواده‌ای که در صف زمین است، زوجی که ازدواجشان منتظر خانه است و مالک کوچکی که تنها یک خانه دارد. سیاست‌گذار هم ابزارهایی در کادر پایان فصل‌ها می‌یابد. معیار ساده است: خانواده باید سرپناهی امن داشته باشد، بتواند روی ماندن در آن حساب کند و برای ازدواج و فرزند و کار برنامه بریزد.</p>
+<h4>سه کلید</h4>
+<p>نخست، فرق درآمد و ثروت: دو خانواده می‌توانند مزد برابر و زندگی بسیار نابرابر داشته باشند. دوم، فرق رانت و سود: رانت درآمدی است که از داشتن چیزی کمیاب می‌رسد، بی‌آن‌که صاحبش چیز تازه‌ای ساخته باشد. سوم، فرق قاعده و سرنوشت: بعضی تنگناها واقعی‌اند و بعضی را اجازه، خط روی نقشه یا مالیاتی که وصول نشده می‌سازد.</p>
+<h4>راهی که می‌رود</h4>
+<ul>
+<li><b>فصل ۱:</b> دیدن نابرابری؛ ترازویی که فقط درآمد یا خرج را وزن کند بخشی از آن را نشان نمی‌دهد.</li>
+<li><b>فصل ۲:</b> رانت زمین از کمیابی خاک می‌آید یا از کمیابی اجازه؟ دانمارک، استونی، سنگاپور و بریتانیا در کنار ایران.</li>
+<li><b>فصل ۳:</b> سرپناه؛ سقف اجاره، امنیت قرارداد و ساختن خانه، با تجربه‌ی وین، آلمان، برلین، آکلند، فنلاند و چند جای دیگر.</li>
+<li><b>فصل ۴:</b> مالیات بر سود فروش، بی‌آن‌که تورم را به نام سود بگیرد یا راه گریز بزرگ‌دارایان را باز بگذارد.</li>
+<li><b>فصل ۵:</b> وقتی دولت صاحب زمین است: چین، هنگ‌کنگ و سنگاپور کنار ایران.</li>
+<li><b>فصل ۶:</b> پول خانه: وام و قسطی که در جیب خانوار جا شود و تعاونی.</li>
+<li><b>فصل ۷:</b> ترتیب ابزارها: از کجا آغاز کنیم و اصلاح چگونه دوام می‌آورد.</li>
+</ul>
+<h4>روش و حدِّ ادعا</h4>
+<p>هر فصل آیینه‌ای رو به ایران دارد و بخشی با نام «گمرک قانون» که می‌پرسد چه چیزی باید همراه یک ابزار وارد شود تا در مقصد هم کار کند. هر عدد مهم منبع، سال و تعریف دارد و اختلاف منابع پنهان نمی‌شود. کتاب همه‌ی نابرابری را توضیح نمی‌دهد و وعده نمی‌دهد ابزارهایش قیمت خانه را به اندازه‌ی معینی پایین بیاورند.</p></details>
 <div class="more"><a href="https://github.com/thechurchofzacidriver/inequality-book">متن و داده‌ها</a><a href="https://github.com/thechurchofzacidriver/inequality-book/issues">گزارش خطا</a></div>
 </div>
 </article>
@@ -167,9 +183,26 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 <h3>سرمایه‌گذاری خارجی و امنیت ملی: چین و آمریکا</h3>
 <p class="desc">هر کشور سرمایه‌ی خارجی را به سود خودش ضابطه‌مند می‌کند. مقایسه‌ی دو نظام، با ارجاع به متن قانون.</p>
 <a class="go" href="https://thechurchofzacidriver.github.io/china-us-fdi-booklet/book/">خواندن کتاب</a>
-<details class="about"><summary>درباره‌ی کتاب</summary><p>کتابچه‌ای تحلیلی درباره‌ی نظام‌های امنیت ملی در سرمایه‌گذاری مستقیم خارجی چین و آمریکا، برای سیاست‌گذاران، پژوهشگران و دانشجویان.</p>
-<p>ایده‌ی ناظر: هر کشور سرمایه‌ی خارجی را چنان ضابطه‌مند می‌کند که به سود خودش باشد و هیچ الگوی واحدی برای همه نیست. کتاب نسخه‌ای تجویز نمی‌کند و چارچوبی ابطال‌پذیر پیش می‌نهد.</p>
-<p>تحلیل سیاستی عمومی است، نه مشاوره‌ی حقوقی برای یک معامله.</p></details>
+<details class="about"><summary>درباره‌ی کتاب</summary><h4>پرسش کتاب</h4>
+<p>۲۲ اکتبر ۲۰۲۶، یک روز و دو متن: در پکن کمیسیون ملی توسعه و اصلاحات تدابیر مدیریت سرمایه‌گذاری خروجی را منتشر کرد و در واشنگتن خزانه‌داری پیش‌نویس آیین‌نامه‌ی اجرایی COINS را. هر دو درباره‌ی سرمایه‌ای است که از مرز بیرون می‌رود، هر دو از امنیت ملی می‌گویند و قاعده‌هایشان شبیه هم نیست. کتاب می‌پرسد چرا.</p>
+<p>پرسش این نیست که کدام مدل «درست» است. پرسش این است که مدل آمریکا چگونه به نفع آمریکا تمام می‌شود و مدل چین چگونه به نفع چین. فرض کار این است که هر کشور سرمایه‌ی خارجی را به سود خودش ضابطه‌مند می‌کند. پس درباره‌ی هر قاعده سه چیز پرسیده می‌شود: چه چیزی را نگه می‌دارد، هزینه‌اش را چه کسی می‌پردازد و چرا با ساختار همان کشور جور است.</p>
+<h4>چهار دروازه، نه دو</h4>
+<p>سرمایه‌ای که میان دو کشور جابه‌جا می‌شود از چهار رژیم می‌گذرد: CFIUS برای ورود سرمایه به آمریکا؛ OISP و COINS برای خروج سرمایه از آمریکا؛ فرمان ۸۳۷ و Order 49 برای خروج سرمایه از چین؛ و قانون سرمایه‌گذاری خارجی و Order 37 برای ورود سرمایه به چین. بیشتر تحلیل‌ها فقط دو دروازه‌ی آمریکایی را می‌بینند.</p>
+<h4>دو منطق</h4>
+<p><b>آمریکا</b> دروازه را بیشتر باز نگه می‌دارد و بار شناخت طرف معامله و اظهارنامه را بر دوش بخش خصوصی می‌گذارد؛ اگر تخلفی پیدا شود، جریمه‌ی سنگین می‌گیرد. به این ترتیب ورود سرمایه، برتری فناوری و اختیار دولت را با هم نگه می‌دارد.</p>
+<p><b>چین</b> کنترل را در خود دروازه می‌گذارد: تأییدیه و ثبت، و قفل شدن مسیر ارز، گمرک و بانک. کنترل حساب سرمایه، هدایت آن به اولویت‌های ملی و نگه داشتن دانش با این ابزارها ممکن می‌شود و تلافی هم از پیش در متن قاعده‌ها نوشته شده است.</p>
+<p>جمع‌بندی کتاب: هدف مشترک، ابزار متفاوت، و هر ابزار متناسب با ساختار صاحبش.</p>
+<h4>در کتاب چه می‌خوانید</h4>
+<ul>
+<li><b>فصل‌های ۱ و ۲:</b> خلاصه‌ی اجرایی و زبان مقایسه.</li>
+<li><b>فصل‌های ۳ تا ۶:</b> چهار دروازه، یکی‌یکی.</li>
+<li><b>فصل‌های ۷ تا ۱۰:</b> مقایسه‌ی دوازده‌محوری، روی هم نشستن رژیم‌ها بر یک معامله، بخش‌های فناوری و ده پرونده‌ی فرضی.</li>
+<li><b>فصل‌های ۱۱ تا ۱۳:</b> دلالت‌های سیاستی، زاویه‌ی ایران و چشم‌انداز ۲۰۲۷ و ۲۰۲۸ با تاریخ‌هایی که فرض کتاب را می‌آزمایند.</li>
+<li><b>فصل‌های ۱۴ و ۱۵:</b> جمع‌بندی و پیوست‌ها.</li>
+</ul>
+<h4>روش و مرزها</h4>
+<p>قانون مکتوب، رویه‌ی اجرایی و استنباط نویسنده از هم جدا نگه داشته شده‌اند. وضعیت حقوقی تا ۸ آذر ۱۴۰۵ (۲۹ نوامبر ۲۰۲۶) است و پس از آن باید دوباره بررسی شود. کتاب اثر قاعده‌ها بر جریان واقعی سرمایه را نسنجیده است. فرض کار یک عدسی است، نه اثبات. برای کشور سوم هم نسخه‌ای نمی‌پیچد: باید همان سه پرسش را درباره‌ی خودش بپرسد.</p>
+<p>این تحلیل سیاستی عمومی است، نه مشاوره‌ی حقوقی برای یک معامله.</p></details>
 <div class="more"><a href="https://github.com/thechurchofzacidriver/china-us-fdi-booklet">متن و داده‌ها</a><a href="https://github.com/thechurchofzacidriver/china-us-fdi-booklet/issues">گزارش خطا</a></div>
 </div>
 </article>
