@@ -64,7 +64,7 @@ h1{font-size:clamp(4rem,11vw,8.5rem);line-height:1.35;font-weight:900}
 /* shelf of entries */
 .books{padding-block:88px 40px;scroll-margin-top:0}
 .books>h2{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;margin-bottom:34px}
-.entry{--c:var(--poppy);--a:var(--lemon);--rest:-30deg;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,72px);align-items:center;margin-bottom:72px}
+.entry{--c:var(--poppy);--a:var(--lemon);--rest:-30deg;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,72px);align-items:start;margin-bottom:72px}
 .entry[data-art=orbit]{--c:var(--ink);--a:var(--sky);--rest:26deg}
 .niche{--w:clamp(180px,22vw,252px);display:grid;place-items:center;aspect-ratio:1/.95;border-radius:50% 50% 36px 36px;background:var(--lemon);position:relative}
 .entry[data-art=orbit] .niche{background:var(--mint)}
@@ -77,6 +77,9 @@ h1{font-size:clamp(4rem,11vw,8.5rem);line-height:1.35;font-weight:900}
 .go{display:inline-flex;align-items:center;gap:14px;min-height:56px;padding:0 30px;border-radius:99px;background:var(--deep);color:#fff;font-weight:900;font-size:1.2rem;text-decoration:none;box-shadow:0 6px 0 var(--ink);transition:translate .2s var(--out),box-shadow .2s var(--out)}
 .go::after{content:"";width:10px;height:10px;border:solid #fff;border-width:0 0 3px 3px;rotate:45deg}
 .go:hover{translate:0 -2px;box-shadow:0 8px 0 var(--ink)}.go:active{translate:0 4px;box-shadow:0 2px 0 var(--ink)}
+.about{margin-top:26px;max-width:36em}.about summary{cursor:pointer;display:inline-flex;align-items:center;gap:12px;min-height:46px;padding:0 22px;border-radius:99px;background:#e5f4ff;font-weight:800;list-style:none}
+.about summary::-webkit-details-marker{display:none}.about summary::after{content:"+";font-size:1.4rem;line-height:1}.about[open] summary::after{content:"−"}
+.about p{margin:14px 0 0}
 .more{display:flex;gap:8px 26px;flex-wrap:wrap;margin-top:26px;border-top:2px dashed #c3ccd8;padding-top:12px}
 .more a{min-height:44px;display:inline-flex;align-items:center;color:var(--mut);text-underline-offset:6px}.more a:hover{color:var(--deep)}
 .js [data-reveal]{opacity:0;translate:0 34px;transition:opacity .7s var(--out),translate .9s var(--out)}
@@ -151,6 +154,9 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 <h3>نابرابری، زمین، مسکن، مالیات</h3>
 <p class="desc">چرا زحمت ما فقیرمان می‌کند و دارایی دیگران ثروتمندشان؟ کتابی تطبیقی با آیینه‌ی ایران.</p>
 <a class="go" href="https://thechurchofzacidriver.github.io/inequality-book/">خواندن کتاب</a>
+<details class="about"><summary>درباره‌ی کتاب</summary><p>این کتاب می‌خواهد بداند فاصله‌ی مزد کسی که کار می‌کند و گران شدن ملکی که کسی دارد از کجا می‌آید و چه چیزی می‌تواند آن را کم کند. پاسخی که فصل به فصل دنبالش می‌رود این است که بخش بزرگی از این نابرابری سرنوشت نیست؛ قاعده‌هایی آن را ساخته‌اند که می‌شود از نو نوشت.</p>
+<p>خواننده‌ی اول آن کسی است که این قاعده‌ها روی زندگی‌اش اجرا می‌شود: مستأجر، خانواده‌ای که در صف زمین است و مالک کوچک. سیاست‌گذار هم ابزارهایی در کادر پایان فصل‌ها می‌یابد.</p>
+<p>هفت فصل از دیدن نابرابری آغاز می‌کند، به زمین، سرپناه، مالیات، زمین دولتی و تأمین مالی خانه می‌رسد و در پایان ابزارها را به ترتیب می‌چیند. هر فصل آیینه‌ای رو به ایران دارد.</p></details>
 <div class="more"><a href="https://github.com/thechurchofzacidriver/inequality-book">متن و داده‌ها</a><a href="https://github.com/thechurchofzacidriver/inequality-book/issues">گزارش خطا</a></div>
 </div>
 </article>
@@ -161,6 +167,9 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 <h3>سرمایه‌گذاری خارجی و امنیت ملی: چین و آمریکا</h3>
 <p class="desc">هر کشور سرمایه‌ی خارجی را به سود خودش ضابطه‌مند می‌کند. مقایسه‌ی دو نظام، با ارجاع به متن قانون.</p>
 <a class="go" href="https://thechurchofzacidriver.github.io/china-us-fdi-booklet/book/">خواندن کتاب</a>
+<details class="about"><summary>درباره‌ی کتاب</summary><p>کتابچه‌ای تحلیلی درباره‌ی نظام‌های امنیت ملی در سرمایه‌گذاری مستقیم خارجی چین و آمریکا، برای سیاست‌گذاران، پژوهشگران و دانشجویان.</p>
+<p>ایده‌ی ناظر: هر کشور سرمایه‌ی خارجی را چنان ضابطه‌مند می‌کند که به سود خودش باشد و هیچ الگوی واحدی برای همه نیست. کتاب نسخه‌ای تجویز نمی‌کند و چارچوبی ابطال‌پذیر پیش می‌نهد.</p>
+<p>تحلیل سیاستی عمومی است، نه مشاوره‌ی حقوقی برای یک معامله.</p></details>
 <div class="more"><a href="https://github.com/thechurchofzacidriver/china-us-fdi-booklet">متن و داده‌ها</a><a href="https://github.com/thechurchofzacidriver/china-us-fdi-booklet/issues">گزارش خطا</a></div>
 </div>
 </article>
