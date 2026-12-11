@@ -100,6 +100,19 @@ h1{font-size:clamp(4rem,11vw,8.5rem);line-height:1.35;font-weight:900}
 footer{background:var(--ink);color:#eef2f7;padding-block:40px}
 footer .w{display:flex;gap:16px 40px;flex-wrap:wrap;justify-content:space-between;align-items:center}footer p{margin:0}footer .mark i{background:var(--lemon)}
 
+
+/* skills + profile */
+.tools{padding-block:72px 64px;background:#fff}
+.tools h2{font-size:clamp(1.7rem,3.6vw,2.4rem);font-weight:900;margin-bottom:10px}
+.tools .sub{font-size:1.1rem;color:var(--mut);max-width:38em;margin:0 0 28px}
+.tl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.tl a{display:block;height:100%;padding:18px 22px;border-radius:24px;background:#e5f4ff;text-decoration:none;box-shadow:0 5px 0 var(--ink);transition:translate .2s var(--out),box-shadow .2s var(--out)}
+.tl a:hover{translate:0 -2px;box-shadow:0 7px 0 var(--ink)}.tl a:active{translate:0 3px;box-shadow:0 2px 0 var(--ink)}
+.tl b{display:block;font-weight:900;font-size:1.12rem}.tl span{display:block;color:var(--mut);font-size:.98rem;line-height:1.9}
+.prof{display:inline-flex;align-items:center;min-height:52px;margin-top:26px;padding:0 26px;border-radius:99px;background:var(--ink);color:#fff;font-weight:800;text-decoration:none}
+.prof:hover{background:var(--deep)}
+footer a{color:#fff;text-underline-offset:5px}
+
 /* opening sequence */
 .open{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:transparent;overflow:hidden}
 .open::backdrop{background:transparent}
@@ -242,8 +255,20 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 <section class="why" aria-labelledby="why">
 <div class="w"><h2 id="why">چرا این کتاب‌ها را می‌نویسم</h2><div class="txt"><p>این کتاب‌ها با کمک دستیار هوش مصنوعی پژوهش و نگاشته شده‌اند و خودشان یک آزمایش‌اند: با دستورالعمل کاریِ دقیق، گردآوری داده‌ی پژوهشی و سامان دادن به داده و تحلیل، کتابی که هوش مصنوعی در نوشتنش کمک کرده تا کجا می‌تواند دقیق‌تر و برای هدفی مشخص، مانند سیاست‌گذاری، به‌کارآمدتر شود؟</p><p>هنوز در حال آزمودنم و امیدوارم متخصصان هر حوزه این راه را کامل‌تر کنند. کسی که رشته‌اش را خوب می‌شناسد ولی با این ابزارها آشنا نیست، شاید نداند چه اندازه از ماه‌ها وقتِ گردآوری و مرتب کردن داده آزاد می‌شود؛ همان وقت را می‌توان صرف پختگی تحلیل و نثر کرد.</p><p>بزرگ‌ترین دشواری من در همه‌ی این کتاب‌ها فارسی است: این‌که معنا دقیق و طبیعی برسد و متن خام نماند.</p><p>متن، داده‌ها و ردّ منبع‌ها باز است تا دانشجو، پژوهشگر و سیاست‌گذار آن‌ها را به کار ببرد، بیازماید و نفر بعدی از جای جلوتری آغاز کند. این پیش‌نویس‌ها داوری مستقل تخصصی نشده‌اند؛ خطا و منبع بهتر را گزارش کنید.</p></div></div>
 </section>
+<section class="tools" id="skills" aria-labelledby="skills-h">
+<div class="w"><h2 id="skills-h">اسکیل‌های پشت کتاب‌ها</h2>
+<p class="sub">هر کتاب با یک اسکیل (دستورالعمل کاریِ ماژولار برای Claude) نوشته شده است. همه‌ی آن‌ها در گیت‌هاب باز هستند تا بتوانید بخوانید، بیازمایید و برای کار خودتان بردارید.</p>
+<ul class="tl">
+<li><a href="https://github.com/thechurchofzacidriver/inequality-book/tree/main/skill"><b>اسکیل کتاب نابرابری</b><span>نگارش فصل‌ها، کارت کشور و راستی‌آزمایی عددها</span></a></li>
+<li><a href="https://github.com/thechurchofzacidriver/china-us-fdi-booklet/tree/main/skill"><b>اسکیل کتابچه‌ی FDI چین و آمریکا</b><span>تحلیل رژیم‌های امنیت سرمایه‌گذاری، با ارجاع به متن قانون</span></a></li>
+<li><a href="https://github.com/thechurchofzacidriver/china-edu-justice-book/tree/main/skill"><b>اسکیل عدالت آموزشی چین</b><span>پژوهش و نگارش کتاب «آموزش؛ حق یا امتیاز؟»</span></a></li>
+<li><a href="https://github.com/thechurchofzacidriver/presidential-advisor-os"><b>presidential-advisor-os</b><span>موتور ماژولار بازبینی سند سیاستی، با قرارداد شواهد و آزمون</span></a></li>
+<li><a href="https://github.com/thechurchofzacidriver/Atlas-az-no"><b>اطلس از نو</b><span>موتور پرامپت تبدیل عکس به کاراکتر؛ نسخه‌ی وب هم دارد</span></a></li>
+</ul>
+<a class="prof" href="https://github.com/thechurchofzacidriver">همه‌ی ریپوها در پروفایل گیت‌هاب ←</a></div>
+</section>
 </main>
-<footer><div class="w"><span class="mark"><i aria-hidden="true"></i>AcidRiver</span><p>مجوز متن‌ها: CC BY-NC 4.0 · استفاده‌ی غیرتجاری با ذکر نام آزاد است. این تحلیل‌ها مشاوره‌ی حقوقی نیستند.</p></div></footer>
+<footer><div class="w"><span class="mark"><i aria-hidden="true"></i>AcidRiver</span><p>مجوز متن‌ها: CC BY-NC 4.0 · استفاده‌ی غیرتجاری با ذکر نام آزاد است. این تحلیل‌ها مشاوره‌ی حقوقی نیستند.</p><a href="https://github.com/thechurchofzacidriver">GitHub</a></div></footer>
 <script>
 (()=>{
 const $=(s,r=document)=>r.querySelector(s);
