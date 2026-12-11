@@ -38,9 +38,9 @@ h1{font-size:clamp(4rem,11vw,8.5rem);line-height:1.35;font-weight:800}
 .s1{--p:.22;width:min(56vw,640px);aspect-ratio:1;background:var(--lemon);left:-6vw;top:10%}
 .s2{--p:-.12;width:120px;height:120px;background:var(--mint);right:-40px;bottom:16%}
 .s3{--p:.4;width:46px;height:46px;background:var(--poppy);right:46%;top:15%}
-.stage{display:flex;justify-content:center;align-items:flex-end;gap:clamp(18px,4vw,56px);direction:rtl;position:relative;padding-bottom:24px}
+.stage{display:flex;justify-content:center;align-items:flex-end;gap:clamp(14px,2.6vw,36px);direction:rtl;position:relative;padding-bottom:24px}
 .stage::after{content:"";position:absolute;inset:auto 0 0;height:20px;border-radius:99px;background:var(--ink);box-shadow:0 14px 24px #202f3e40}
-.stage .slot{--w:clamp(118px,17vw,214px)}.stage .slot+.slot{--w:clamp(106px,15vw,188px)}
+.stage .slot{--w:clamp(104px,13vw,168px)}.stage .slot+.slot{--w:clamp(96px,11.6vw,150px)}
 .cue{position:absolute;bottom:22px;left:50%;translate:-50% 0;white-space:nowrap;display:flex;align-items:center;gap:10px;min-height:50px;padding:0 22px;border-radius:99px;background:#fff;font-weight:800;text-decoration:none;box-shadow:var(--shadow)}
 .cue span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--mint)}
 
@@ -204,6 +204,41 @@ footer{background:#0A1019}
 :focus-visible{box-shadow:0 0 0 7px var(--bg)}
 }
 
+
+/* serious pass: fewer toys, tighter geometry */
+.hero{min-height:min(620px,calc(100svh - 72px))}
+.entry[data-art=bubble]{--c:#8E2434}
+:root{--poppy:#9E2F3E;--lemon:#C9A24B;--mint:#A9C7B8}
+.hero{background:var(--soft);border-radius:0;border-bottom:1px solid var(--line)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(90deg,transparent 0 79px,var(--line) 79px 80px);opacity:.35;-webkit-mask:linear-gradient(#000,transparent 85%);mask:linear-gradient(#000,transparent 85%)}
+h1{font-size:clamp(3rem,8.5vw,6.2rem);font-weight:700;line-height:1.4;letter-spacing:-.01em}
+.lead{font-weight:500;color:var(--mut)}
+.stage::after{height:3px;border-radius:0;box-shadow:none;background:var(--ink);opacity:.8}
+.mark i{width:20px;height:20px;border-radius:3px;background:var(--poppy)}
+.cue{border-radius:10px;box-shadow:0 1px 0 var(--line);border:1px solid var(--line);min-height:46px;font-weight:700}
+.cue span{border-radius:6px;background:var(--ink);color:var(--bg);width:26px;height:26px}
+.niche{border-radius:14px;background:var(--soft);border:1px solid var(--line);aspect-ratio:1/.9}
+.entry[data-art=orbit] .niche,.entry[data-art=bubble] .niche{background:var(--soft)}
+.niche::after{height:3px;border-radius:0;opacity:.8}
+.tag{border-radius:6px;background:transparent;border:1px solid var(--line);color:var(--mut);font-weight:700;padding:0 12px;font-size:.85rem}
+.go{border-radius:10px;min-height:52px;padding:0 26px;font-size:1.08rem;box-shadow:none}
+.go:hover{box-shadow:0 10px 20px -12px #1d2b3a99}
+.go::after{width:8px;height:8px;border-width:0 0 2px 2px}
+.about summary{border-radius:10px;min-height:44px}
+.stat li{border-radius:8px;background:transparent}
+.acts a,.acts button{border-radius:8px}
+.topnav li a{border-radius:8px}.topnav .gh{border-radius:8px}
+.sk,.nums li,.steps li{border-radius:12px}.sk:hover{box-shadow:none;border-color:var(--ink);translate:0 0}
+.steps li::before{border-radius:6px}
+.crit .box{border-radius:14px}.crit a{border-radius:10px}
+.prof{border-radius:10px;min-height:48px}
+.why{background:var(--soft);border-radius:0;border-block:1px solid var(--line);margin-top:56px}
+.why h2::after{width:56px;height:5px;border-radius:0;background:var(--poppy)}
+.why p:last-child{border-radius:12px;border:1px solid var(--line)}
+.entry h3{font-weight:700}.books>h2,.trust h2,.tools h2,.crit h2{font-weight:700}
+.sk h3{font-weight:700}.nums b{font-weight:700}
+@media(prefers-color-scheme:dark){.why{background:#101c2a}.hero::before{opacity:.5}.cue{background:var(--card)}.cue span{color:#0F1722}}
+
 /* opening sequence */
 .open{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:transparent;overflow:hidden}
 .open::backdrop{background:transparent}
@@ -244,7 +279,7 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 <nav class="topnav" aria-label="منوی اصلی"><div class="w"><a class="mark" href="#" aria-label="AcidRiver، بالای صفحه"><i aria-hidden="true"></i>AcidRiver</a>
 <ul><li><a href="#books">کتاب‌ها</a></li><li><a href="#trust">راستی‌آزمایی</a></li><li><a href="#skills">اسکیل‌ها</a></li><li><a href="method/">روش</a></li><li><a class="gh" href="https://github.com/thechurchofzacidriver">GitHub</a></li></ul></div></nav>
 <header class="hero">
-<span class="sun s1" aria-hidden="true"></span><span class="sun s2" aria-hidden="true"></span><span class="sun s3" aria-hidden="true"></span>
+
 <div class="w hw">
 <div>
 <h1>کتاب‌ها</h1>
