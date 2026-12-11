@@ -57,6 +57,10 @@ h1{font-size:clamp(4rem,11vw,8.5rem);line-height:1.35;font-weight:900}
 [data-art=land] .art i:nth-child(1){right:0;height:38%;background:var(--mint)}[data-art=land] .art i:nth-child(2){right:34.5%;height:64%;background:var(--sky)}[data-art=land] .art i:nth-child(3){right:69%;height:100%}
 [data-art=orbit] .art i{width:60%;aspect-ratio:1;border-radius:50%;bottom:8%}
 [data-art=orbit] .art i:nth-child(1){right:0;background:var(--poppy)}[data-art=orbit] .art i:nth-child(2){left:0;background:var(--sky);mix-blend-mode:screen}[data-art=orbit] .art i:nth-child(3){display:none}
+[data-art=bubble] .art i{border-radius:50%;aspect-ratio:1}
+[data-art=bubble] .art i:nth-child(1){right:0;bottom:0;width:56%;background:var(--lemon)}[data-art=bubble] .art i:nth-child(2){left:4%;bottom:34%;width:36%;background:var(--sky)}[data-art=bubble] .art i:nth-child(3){left:36%;bottom:0;width:22%;background:var(--mint)}
+.entry[data-art=bubble]{--c:var(--deep);--a:var(--mint);--rest:-22deg}
+.entry[data-art=bubble] .niche{background:var(--sky)}
 .slot:focus-visible{outline-offset:14px;box-shadow:none}
 .slot:focus-visible,.slot.hot{--lift:-14px;--rx:3deg}
 .slot:focus-visible::before,.slot.hot::before{transform:scale(.86);opacity:.6}
@@ -132,7 +136,7 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 </style>
 </head>
 <body>
-<a class="skip" href="#books">دو کتاب برای خواندن</a>
+<a class="skip" href="#books">سه کتاب برای خواندن</a>
 <header class="hero">
 <span class="sun s1" aria-hidden="true"></span><span class="sun s2" aria-hidden="true"></span><span class="sun s3" aria-hidden="true"></span>
 <div class="w mast"><span class="mark"><i aria-hidden="true"></i>AcidRiver</span><a href="#why">چرا این کتاب‌ها را می‌نویسم</a></div>
@@ -143,7 +147,7 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 </div>
 <div class="stage"></div>
 </div>
-<a class="cue" href="#books">دو کتاب برای خواندن، پایین‌تر <span aria-hidden="true">↓</span></a>
+<a class="cue" href="#books">سه کتاب برای خواندن، پایین‌تر <span aria-hidden="true">↓</span></a>
 </header>
 <main>
 <section class="books w" id="books" aria-label="کتاب‌ها">
@@ -204,6 +208,34 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 <p>قانون مکتوب، رویه‌ی اجرایی و استنباط نویسنده از هم جدا نگه داشته شده‌اند. وضعیت حقوقی تا ۸ آذر ۱۴۰۵ (۲۹ نوامبر ۲۰۲۶) است و پس از آن باید دوباره بررسی شود. کتاب اثر قاعده‌ها بر جریان واقعی سرمایه را نسنجیده است. فرض کار یک عدسی است، نه اثبات. برای کشور سوم هم نسخه‌ای نمی‌پیچد: باید همان سه پرسش را درباره‌ی خودش بپرسد.</p>
 <p>این تحلیل سیاستی عمومی است، نه مشاوره‌ی حقوقی برای یک معامله.</p></details>
 <div class="more"><a href="https://github.com/thechurchofzacidriver/china-us-fdi-booklet">متن و داده‌ها</a><a href="https://github.com/thechurchofzacidriver/china-us-fdi-booklet/issues">گزارش خطا</a></div>
+</div>
+</article>
+<article class="entry" id="edu" data-art="bubble" data-paper="#ffffff" data-reveal>
+<div class="niche"></div>
+<div>
+<span class="tag">پیش‌نویس برای نقد، ۲۰ آذر ۱۴۰۵</span>
+<h3>آموزش؛ حق یا امتیاز؟</h3>
+<p class="desc">وقتی فرصت آموزشی بهتر به توان پرداخت خانواده گره می‌خورد، از تجربه‌ی چین چه می‌توان برای عدالت آموزشی ایران آموخت؟</p>
+<a class="go" href="https://thechurchofzacidriver.github.io/china-edu-justice/">خواندن کتاب</a>
+<details class="about"><summary>درباره‌ی کتاب</summary><h4>پرسش کتاب</h4>
+<p>آموزش، به‌خلاف بیشتر کالاها، تعیین می‌کند فرزندان امروز در جامعه‌ی فردا کجا بایستند. اگر این جایگاه به آنچه خانواده می‌تواند بپردازد گره بخورد، نابرابری یک نسل به نسل بعد منتقل می‌شود. کتاب می‌پرسد: آیا می‌توان با بازسازی ظرفیت دولت در تأمین مالی، تنظیم‌گری، توزیع منابع و تضمین کیفیت آموزش عمومی، روند تبدیل آموزش به امتیاز طبقاتی را معکوس کرد؟</p>
+<h4>مسئله فقط مدرسه‌ی غیردولتی نیست</h4>
+<p>فرصت آموزشی از سه راه به پول گره می‌خورد: مدرسه‌ی غیردولتی؛ مدرسه‌ی دولتی‌ای که پول می‌گیرد یا دانش‌آموز را گزینش می‌کند؛ و آموزش سایه، یعنی کلاس خصوصی و صنعت کنکور. برای همین کتاب از بازاری‌شدن «کل نظام مدرسه» سخن می‌گوید، با اینکه حدود ۱۵ درصد دانش‌آموزان در مدرسه‌ی غیردولتی‌اند.</p>
+<h4>چرا چین</h4>
+<p>چین ابزارهایی به کار گرفته که همین پرسش را نشانه رفته‌اند: کف مشترک برای دوره‌ی اجباری، سرانه‌ای که همراه دانش‌آموز می‌رود، آزمون سراسری و سیاست «کاهش دوگانه» برای مهار کلاس‌های بیرون از مدرسه. کتاب ابزارهای سیاستی چین را می‌سنجد، نه شیوه‌ی حکمرانی‌اش را، و آمار رسمی چین را گزارش رسمی می‌داند، نه اثبات نتیجه.</p>
+<h4>راهی که می‌رود</h4>
+<ul>
+<li><b>فصل ۱:</b> آموزش حق است، نه امتیاز؛ چارچوب نظری و شرایط رد شدن ادعاها.</li>
+<li><b>فصل ۲:</b> تاریخ مدرسه‌ی پولی و گزینشی در ایران از ۱۳۵۸ تا امروز.</li>
+<li><b>فصل ۳:</b> مسابقه‌ای با خط شروع نابرابر؛ داده‌های یادگیری، مدرسه و کنکور.</li>
+<li><b>فصل ۴:</b> معماری آموزش چین: حاکمیت، پول، معلم، برنامه‌ی درسی، آزمون و جغرافیا.</li>
+<li><b>فصل ۵:</b> کاهش دوگانه: چه چیزی برچیده شد و چه تقاضایی ماند.</li>
+<li><b>فصل ۶:</b> سنجش هشت ابزار چینی برای ایران با چهار پرسش و پنج معیار.</li>
+<li><b>فصل ۷:</b> برنامه‌ای آزمودنی، با ترتیب، نهاد مسئول، شاخص و نشانه‌ی هشدار برای هر ابزار.</li>
+</ul>
+<h4>روش و حدِّ ادعا</h4>
+<p>واقعیت تاریخی، داده‌ی آماری، تفسیر نویسنده و پیشنهاد سیاستی در متن جدا نگه داشته شده‌اند و هر جا شاهد کافی نبوده، نبودنش گفته شده است. پاسخ کتاب مشروط است: تأمین مالی عمومی همراه با نهادهای پاسخ‌گو به‌نظر شرط لازم است، ولی کافی نیست؛ و هیچ ابزار چینی در شواهد کتاب به پایه‌ی «آزموده و مؤثر بر کاهش نابرابری» نرسید. پس ابزارهای پیشنهادی باید نخست در مقیاس کوچک آزموده شوند.</p></details>
+<div class="more"><a href="https://github.com/thechurchofzacidriver/china-edu-justice-revision">متن و داده‌ها</a><a href="https://github.com/thechurchofzacidriver/china-edu-justice-revision/issues">گزارش خطا</a></div>
 </div>
 </article>
 </section>
