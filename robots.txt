@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thechurchofzacidriver.github.io/sitemap.xml

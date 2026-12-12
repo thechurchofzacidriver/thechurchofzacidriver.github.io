@@ -1,0 +1,22 @@
+# کتاب‌ها · AcidRiver
+
+> پژوهش‌های تطبیقی به فارسی، با ارجاع به منبع. متن‌ها پیش‌نویس برای نقد هستند و داوری مستقل تخصصی نشده‌اند. مجوز متن‌ها: CC BY-NC 4.0. نویسنده: AcidRiver.
+> Persian comparative policy books with sourced claims. Drafts open for critique; text licensed CC BY-NC 4.0.
+
+## کتاب‌ها / Books
+- [نابرابری، زمین، مسکن، مالیات](https://thechurchofzacidriver.github.io/inequality-book/): کتابی تطبیقی با آیینهٔ ایران؛ ادعاها و اختلاف منابع به‌صورت داده ثبت شده است. Data and claims: https://github.com/thechurchofzacidriver/inequality-book
+- [سرمایه‌گذاری خارجی و امنیت ملی: چین و آمریکا](https://thechurchofzacidriver.github.io/china-us-fdi-booklet/book/): مقایسهٔ رژیم‌های امنیت سرمایه‌گذاری، با ارجاع به متن قانون.
+- [آموزش؛ حق یا امتیاز؟](https://thechurchofzacidriver.github.io/china-edu-justice/): الگوگیری از آموزش چین برای عدالت آموزشی ایران.
+
+## روش و قاعدهٔ ادعا / Method
+- [روش کار](https://thechurchofzacidriver.github.io/method/): هر ادعا وضعیتی دارد (تأییدشده، با قید، نیازمند منبع، مورد اختلاف، ردشده) و منبعش ثبت می‌شود. برای نقل‌قول، وضعیت ادعا را هم بیاورید.
+
+## اسکیل‌ها / Skills (Claude)
+- https://github.com/thechurchofzacidriver/inequality-book
+- https://github.com/thechurchofzacidriver/china-us-fdi-booklet
+- https://github.com/thechurchofzacidriver/china-edu-justice-book
+- https://github.com/thechurchofzacidriver/vira
+- https://github.com/thechurchofzacidriver/china-watershed-afforestation
+- https://github.com/thechurchofzacidriver/nazm
+- https://github.com/thechurchofzacidriver/Atlas-az-no
+- https://github.com/thechurchofzacidriver/presidential-advisor-os
