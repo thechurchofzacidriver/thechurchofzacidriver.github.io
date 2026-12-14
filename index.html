@@ -252,6 +252,8 @@ h1{font-size:clamp(3rem,8.5vw,6.2rem);font-weight:700;line-height:1.4;letter-spa
 .cube i:nth-child(4){--f:#8A561C}
 .cube i:nth-child(1){transform:translateZ(calc(var(--s)/2))}.cube i:nth-child(2){transform:rotateY(90deg) translateZ(calc(var(--s)/2))}.cube i:nth-child(3){transform:rotateX(90deg) translateZ(calc(var(--s)/2))}
 .cube i:nth-child(4){transform:rotateY(180deg) translateZ(calc(var(--s)/2))}.cube i:nth-child(5){transform:rotateY(-90deg) translateZ(calc(var(--s)/2))}.cube i:nth-child(6){transform:rotateX(-90deg) translateZ(calc(var(--s)/2))}
+.solid{position:absolute;inset:0}.lab .niche.live>a{display:none}
+.lab .niche{aspect-ratio:1}
 @keyframes turn{to{transform:rotateX(-18deg) rotateY(328deg)}}
 @media(max-width:800px){.lab{grid-template-columns:1fr}}
 
@@ -406,7 +408,7 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 </section>
 <section class="lab w" id="lab" aria-labelledby="lab-h" data-reveal>
 <h2 id="lab-h">آزمایشگاه</h2>
-<div class="niche"><a href="https://thechurchofzacidriver.github.io/trilab-3d/" tabindex="-1" aria-hidden="true"><span class="cube"><i>∑<small>ریاضی</small></i><i>⚛︎<small>فیزیک</small></i><i>⚗︎<small>شیمی</small></i><i>∑<small>ریاضی</small></i><i>☉<small>نجوم</small></i><i>⚛︎<small>فیزیک</small></i></span></a></div>
+<div class="niche" id="lab-niche"><a href="https://thechurchofzacidriver.github.io/trilab-3d/" tabindex="-1" aria-hidden="true"><span class="cube"><i>∑<small>ریاضی</small></i><i>⚛︎<small>فیزیک</small></i><i>⚗︎<small>شیمی</small></i><i>∑<small>ریاضی</small></i><i>☉<small>نجوم</small></i><i>⚛︎<small>فیزیک</small></i></span></a><div class="solid" id="lab-solid" aria-hidden="true"></div></div>
 <div>
 <span class="tag">تازه · برای یادگیری و تدریس</span>
 <h3>پدیدار؛ TriLab 3D</h3>
@@ -552,6 +554,12 @@ document.addEventListener('click',e=>{
   const done=()=>{b.textContent='کپی شد';setTimeout(()=>b.textContent=old,1600)};
   if(navigator.clipboard?.writeText)navigator.clipboard.writeText(u).then(done,()=>{prompt('نشانی را کپی کنید',u)});else prompt('نشانی را کپی کنید',u);
 });
+/* the lab emblem loads only when its section is near */
+(()=>{const niche=$('#lab-niche');if(!niche||!('IntersectionObserver'in window))return;
+  const io=new IntersectionObserver(async es=>{if(!es[0].isIntersecting)return;io.disconnect();
+    try{const[m,data]=await Promise.all([import('./assets/lab-solid.js'),fetch('/trilab-3d/stats.json').then(r=>r.ok?r.json():null).catch(()=>null),document.fonts?.load('800 40px V','پدیدار')]);
+      m.mount($('#lab-solid'),data,{open:id=>location.assign('https://thechurchofzacidriver.github.io/trilab-3d/#'+encodeURIComponent(id))});niche.classList.add('live')}catch(e){$('#lab-solid').replaceChildren()}},{rootMargin:'300px'});
+  io.observe(niche)})();
 /* lab counts come from the lab's own build, so they follow new experiments */
 fetch('/trilab-3d/stats.json').then(r=>r.ok?r.json():null).then(n=>{if(!n)return;const fa=new Intl.NumberFormat('fa-IR');
   document.querySelectorAll('[data-lab]').forEach(e=>{const v=n[e.dataset.lab];if(Number.isInteger(v))e.textContent=fa.format(v)})}).catch(()=>{});
