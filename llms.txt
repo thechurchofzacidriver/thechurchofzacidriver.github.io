@@ -9,7 +9,7 @@
 - [آموزش؛ حق یا امتیاز؟](https://thechurchofzacidriver.github.io/china-edu-justice/): الگوگیری از آموزش چین برای عدالت آموزشی ایران.
 
 ## آزمایشگاه / Lab
-- [سه‌آزمایش · TriLab 3D](https://thechurchofzacidriver.github.io/trilab-3d/): آزمایشگاه سه‌بعدی ریاضی، فیزیک و شیمی با درس فارسی و انگلیسی. Interactive 3D math, physics and chemistry lab. Source: https://github.com/thechurchofzacidriver/trilab-3d
+- [پدیدار · TriLab 3D](https://thechurchofzacidriver.github.io/trilab-3d/): آزمایشگاه سه‌بعدی ریاضی، فیزیک و شیمی با درس فارسی و انگلیسی. Interactive 3D math, physics and chemistry lab. Source: https://github.com/thechurchofzacidriver/trilab-3d
 
 ## روش و قاعدهٔ ادعا / Method
 - [روش کار](https://thechurchofzacidriver.github.io/method/): هر ادعا وضعیتی دارد (تأییدشده، با قید، نیازمند منبع، مورد اختلاف، ردشده) و منبعش ثبت می‌شود. برای نقل‌قول، وضعیت ادعا را هم بیاورید.
