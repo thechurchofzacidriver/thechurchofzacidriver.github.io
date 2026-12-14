@@ -239,6 +239,21 @@ h1{font-size:clamp(3rem,8.5vw,6.2rem);font-weight:700;line-height:1.4;letter-spa
 .sk h3{font-weight:700}.nums b{font-weight:700}
 @media all{.why{background:#101c2a}.hero::before{opacity:.5}.cue{background:var(--card)}.cue span{color:#0F1722}}
 
+/* lab: same shelf language, a turning cube instead of a book */
+.lab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,72px);align-items:start;padding-block:56px 8px}
+.lab>h2{grid-column:1/-1;font-size:clamp(1.8rem,4vw,2.8rem);font-weight:700}
+.lab h3{font-size:clamp(1.7rem,3.3vw,2.6rem);line-height:1.65;font-weight:700;margin:.35em 0 .2em}
+.lab .niche{position:relative!important;top:0}.lab .niche::after{display:none}
+.lab .niche a{--s:calc(var(--w)*.72);display:block;width:var(--s);height:var(--s);perspective:900px;text-decoration:none;color:#fff}
+.cube{display:block;position:relative;width:100%;height:100%;transform-style:preserve-3d;transform:rotateX(-18deg) rotateY(-32deg);animation:turn 24s linear infinite}
+.cube i{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;border-radius:12px;font-style:normal;font-size:calc(var(--s)*.34);line-height:1.3;font-weight:800;background:var(--f);box-shadow:inset 0 0 0 1px #fff4,inset 0 0 40px #0006;backface-visibility:hidden}
+.cube i small{font-size:calc(var(--s)*.11);font-weight:700}
+.cube i:nth-child(1),.cube i:nth-child(4){--f:#4B3A8F}.cube i:nth-child(2),.cube i:nth-child(5){--f:#1C5A80}.cube i:nth-child(3),.cube i:nth-child(6){--f:#1F6B50}
+.cube i:nth-child(1){transform:translateZ(calc(var(--s)/2))}.cube i:nth-child(2){transform:rotateY(90deg) translateZ(calc(var(--s)/2))}.cube i:nth-child(3){transform:rotateX(90deg) translateZ(calc(var(--s)/2))}
+.cube i:nth-child(4){transform:rotateY(180deg) translateZ(calc(var(--s)/2))}.cube i:nth-child(5){transform:rotateY(-90deg) translateZ(calc(var(--s)/2))}.cube i:nth-child(6){transform:rotateX(-90deg) translateZ(calc(var(--s)/2))}
+@keyframes turn{to{transform:rotateX(-18deg) rotateY(328deg)}}
+@media(max-width:800px){.lab{grid-template-columns:1fr}}
+
 /* opening sequence */
 .open{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:transparent;overflow:hidden}
 .open::backdrop{background:transparent}
@@ -277,7 +292,7 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 <body>
 <a class="skip" href="#books">سه کتاب برای خواندن</a>
 <nav class="topnav" aria-label="منوی اصلی"><div class="w"><a class="mark" href="#" aria-label="AcidRiver، بالای صفحه"><i aria-hidden="true"></i>AcidRiver</a>
-<ul><li><a href="#books">کتاب‌ها</a></li><li><a href="#trust">راستی‌آزمایی</a></li><li><a href="#skills">اسکیل‌ها</a></li><li><a href="method/">روش</a></li><li><a class="gh" href="https://github.com/thechurchofzacidriver">GitHub</a></li></ul></div></nav>
+<ul><li><a href="#books">کتاب‌ها</a></li><li><a href="#lab">آزمایشگاه</a></li><li><a href="#trust">راستی‌آزمایی</a></li><li><a href="#skills">اسکیل‌ها</a></li><li><a href="method/">روش</a></li><li><a class="gh" href="https://github.com/thechurchofzacidriver">GitHub</a></li></ul></div></nav>
 <header class="hero">
 
 <div class="w hw">
@@ -387,6 +402,30 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 <div class="more"><a href="https://github.com/thechurchofzacidriver/china-edu-justice-book">متن و داده‌ها</a><a href="https://github.com/thechurchofzacidriver/china-edu-justice-book/issues">گزارش خطا</a></div>
 </div>
 </article>
+</section>
+<section class="lab w" id="lab" aria-labelledby="lab-h" data-reveal>
+<h2 id="lab-h">آزمایشگاه</h2>
+<div class="niche"><a href="https://thechurchofzacidriver.github.io/trilab-3d/" tabindex="-1" aria-hidden="true"><span class="cube"><i>∑<small>ریاضی</small></i><i>⚛︎<small>فیزیک</small></i><i>⚗︎<small>شیمی</small></i><i>∑<small>ریاضی</small></i><i>⚛︎<small>فیزیک</small></i><i>⚗︎<small>شیمی</small></i></span></a></div>
+<div>
+<span class="tag">تازه · برای یادگیری و تدریس</span>
+<h3>سه‌آزمایش؛ TriLab 3D</h3>
+<p class="desc">آزمایشگاه سه‌بعدی و تعاملی ریاضی، فیزیک و شیمی. پارامترها را تغییر دهید، نتیجه را ببینید و درس کوتاه هر آزمایش را بخوانید.</p>
+<ul class="stat" aria-label="محتوای آزمایشگاه"><li><b>۴۵</b><span>آزمایش</span></li><li><b>۱۲</b><span>ریاضی</span></li><li><b>۲۱</b><span>فیزیک</span></li><li><b>۱۲</b><span>شیمی</span></li><li><b>۲</b><span>زبان: فارسی و انگلیسی</span></li></ul>
+<a class="go" href="https://thechurchofzacidriver.github.io/trilab-3d/">ورود به آزمایشگاه</a>
+<details class="about"><summary>درباره‌ی آزمایشگاه</summary>
+<h4>چه چیزی در آن است</h4>
+<ul>
+<li><b>ریاضی:</b> تابع، مشتق و انتگرال، ماتریس، مثلثات، احتمال، آشوب و هندسه.</li>
+<li><b>فیزیک:</b> مکانیک، ترمودینامیک، الکترومغناطیس، موج و نور و فیزیک مدرن.</li>
+<li><b>شیمی:</b> جدول تناوبی، اتم و پیوند، استوکیومتری، گازها، الکتروشیمی، اسید و باز و واکنش‌ها.</li>
+</ul>
+<h4>حدِّ ادعا</h4>
+<p>مدل‌ها آموزشی‌اند و هر آزمایش محدودیت مدل خود را می‌گوید. متن درس‌ها هنوز به دست دبیر یا استاد بازبینی نشده است؛ اگر خطایی دیدید گزارش دهید.</p>
+<h4>مجوز</h4>
+<p>استفاده‌ی غیرتجاری آزاد است. استفاده‌ی تجاری توافق کتبی می‌خواهد.</p>
+</details>
+<div class="more"><a href="https://github.com/thechurchofzacidriver/trilab-3d">کد و متن درس‌ها</a><a href="https://github.com/thechurchofzacidriver/trilab-3d/issues">گزارش خطا</a><a href="https://github.com/thechurchofzacidriver/trilab-3d/blob/main/LICENSE">مجوز</a></div>
+</div>
 </section>
 <section class="trust w" id="trust" aria-labelledby="trust-h" data-reveal>
 <h2 id="trust-h">چگونه راستی‌آزمایی می‌شود</h2>
@@ -596,7 +635,7 @@ function play(src,entry,url){
 
 document.addEventListener('click',e=>{
   const a=e.target.closest?.('a.go, a.slot');
-  if(!a)return;
+  if(!a||(!a.dataset.id&&!a.closest('.entry')))return;
   if(busy){e.preventDefault();return}
   /* new-tab clicks, reduced motion and old browsers keep the native link */
   if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||calm.matches||seen()||!window.HTMLDialogElement||!Element.prototype.animate)return;
