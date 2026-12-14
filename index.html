@@ -249,6 +249,7 @@ h1{font-size:clamp(3rem,8.5vw,6.2rem);font-weight:700;line-height:1.4;letter-spa
 .cube i{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;border-radius:12px;font-style:normal;font-size:calc(var(--s)*.34);line-height:1.3;font-weight:800;background:var(--f);box-shadow:inset 0 0 0 1px #fff4,inset 0 0 40px #0006;backface-visibility:hidden}
 .cube i small{font-size:calc(var(--s)*.11);font-weight:700}
 .cube i:nth-child(1),.cube i:nth-child(4){--f:#4B3A8F}.cube i:nth-child(2),.cube i:nth-child(5){--f:#1C5A80}.cube i:nth-child(3),.cube i:nth-child(6){--f:#1F6B50}
+.cube i:nth-child(4){--f:#8A561C}
 .cube i:nth-child(1){transform:translateZ(calc(var(--s)/2))}.cube i:nth-child(2){transform:rotateY(90deg) translateZ(calc(var(--s)/2))}.cube i:nth-child(3){transform:rotateX(90deg) translateZ(calc(var(--s)/2))}
 .cube i:nth-child(4){transform:rotateY(180deg) translateZ(calc(var(--s)/2))}.cube i:nth-child(5){transform:rotateY(-90deg) translateZ(calc(var(--s)/2))}.cube i:nth-child(6){transform:rotateX(-90deg) translateZ(calc(var(--s)/2))}
 @keyframes turn{to{transform:rotateX(-18deg) rotateY(328deg)}}
@@ -405,12 +406,12 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 </section>
 <section class="lab w" id="lab" aria-labelledby="lab-h" data-reveal>
 <h2 id="lab-h">آزمایشگاه</h2>
-<div class="niche"><a href="https://thechurchofzacidriver.github.io/trilab-3d/" tabindex="-1" aria-hidden="true"><span class="cube"><i>∑<small>ریاضی</small></i><i>⚛︎<small>فیزیک</small></i><i>⚗︎<small>شیمی</small></i><i>∑<small>ریاضی</small></i><i>⚛︎<small>فیزیک</small></i><i>⚗︎<small>شیمی</small></i></span></a></div>
+<div class="niche"><a href="https://thechurchofzacidriver.github.io/trilab-3d/" tabindex="-1" aria-hidden="true"><span class="cube"><i>∑<small>ریاضی</small></i><i>⚛︎<small>فیزیک</small></i><i>⚗︎<small>شیمی</small></i><i>∑<small>ریاضی</small></i><i>☉<small>نجوم</small></i><i>⚛︎<small>فیزیک</small></i></span></a></div>
 <div>
 <span class="tag">تازه · برای یادگیری و تدریس</span>
 <h3>پدیدار؛ TriLab 3D</h3>
-<p class="desc">آزمایشگاه سه‌بعدی و تعاملی ریاضی، فیزیک و شیمی. پارامترها را تغییر دهید، نتیجه را ببینید و درس کوتاه هر آزمایش را بخوانید.</p>
-<ul class="stat" aria-label="محتوای آزمایشگاه"><li><b>۴۵</b><span>آزمایش</span></li><li><b>۱۲</b><span>ریاضی</span></li><li><b>۲۱</b><span>فیزیک</span></li><li><b>۱۲</b><span>شیمی</span></li><li><b>۲</b><span>زبان: فارسی و انگلیسی</span></li></ul>
+<p class="desc">آزمایشگاه سه‌بعدی و تعاملی ریاضی، فیزیک، شیمی و نجوم. پارامترها را تغییر دهید، نتیجه را ببینید و درس کوتاه هر آزمایش را بخوانید.</p>
+<ul class="stat" aria-label="محتوای آزمایشگاه"><li><b data-lab="total">۴۸</b><span>آزمایش</span></li><li><b data-lab="math">۱۲</b><span>ریاضی</span></li><li><b data-lab="phys">۲۱</b><span>فیزیک</span></li><li><b data-lab="chem">۱۲</b><span>شیمی</span></li><li><b data-lab="astro">۳</b><span>نجوم</span></li><li><b>۲</b><span>زبان: فارسی و انگلیسی</span></li></ul>
 <a class="go" href="https://thechurchofzacidriver.github.io/trilab-3d/">ورود به آزمایشگاه</a>
 <details class="about"><summary>درباره‌ی آزمایشگاه</summary>
 <h4>چه چیزی در آن است</h4>
@@ -418,6 +419,7 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 <li><b>ریاضی:</b> تابع، مشتق و انتگرال، ماتریس، مثلثات، احتمال، آشوب و هندسه.</li>
 <li><b>فیزیک:</b> مکانیک، ترمودینامیک، الکترومغناطیس، موج و نور و فیزیک مدرن.</li>
 <li><b>شیمی:</b> جدول تناوبی، اتم و پیوند، استوکیومتری، گازها، الکتروشیمی، اسید و باز و واکنش‌ها.</li>
+<li><b>نجوم:</b> منظومه‌ی خورشیدی، فازهای ماه و گرفتگی، زندگی ستارگان.</li>
 </ul>
 <h4>حدِّ ادعا</h4>
 <p>مدل‌ها آموزشی‌اند و هر آزمایش محدودیت مدل خود را می‌گوید. متن درس‌ها هنوز به دست دبیر یا استاد بازبینی نشده است؛ اگر خطایی دیدید گزارش دهید.</p>
@@ -550,6 +552,9 @@ document.addEventListener('click',e=>{
   const done=()=>{b.textContent='کپی شد';setTimeout(()=>b.textContent=old,1600)};
   if(navigator.clipboard?.writeText)navigator.clipboard.writeText(u).then(done,()=>{prompt('نشانی را کپی کنید',u)});else prompt('نشانی را کپی کنید',u);
 });
+/* lab counts come from the lab's own build, so they follow new experiments */
+fetch('/trilab-3d/stats.json').then(r=>r.ok?r.json():null).then(n=>{if(!n)return;const fa=new Intl.NumberFormat('fa-IR');
+  document.querySelectorAll('[data-lab]').forEach(e=>{const v=n[e.dataset.lab];if(Number.isInteger(v))e.textContent=fa.format(v)})}).catch(()=>{});
 /* the opening sequence plays once per visit */
 const seen=()=>{try{return sessionStorage.getItem('azo-open')==='1'}catch(e){return false}};
 const mark=()=>{try{sessionStorage.setItem('azo-open','1')}catch(e){}};
