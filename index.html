@@ -317,40 +317,56 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 @media(max-height:620px) and (min-width:801px){.hero{min-height:560px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.js [data-reveal]{opacity:1;translate:none}.sun{translate:none}.slot.hot,.slot:focus-visible{--lift:0px;--rx:0deg}}
 @media print{.cue,.stage,.niche{display:none}.js [data-reveal]{opacity:1}}
+
+/* grouped interactive projects, placed after the book shelf */
+.projects{padding-top:58px}
+.projects-head{margin-bottom:18px}
+.projects-head h2{font-size:clamp(1.9rem,4vw,2.8rem);font-weight:800}
+.projects-head p{max-width:42em;margin:8px 0 0;color:var(--mut);font-size:1.08rem}
+.voxel-feature{padding-block:26px 62px}
+.voxel-card{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(210px,.75fr);gap:clamp(24px,5vw,60px);align-items:center;padding:clamp(26px,5vw,58px);border-radius:32px;background:linear-gradient(125deg,#160f2b,#25143a 58%,#102b32);color:#fff0e8;box-shadow:0 18px 44px -24px #1d2b3a88}
+.voxel-card::before{content:"";position:absolute;z-index:-1;width:440px;aspect-ratio:1;border:1px solid #ff9e7a44;border-radius:50%;right:-180px;bottom:-260px;box-shadow:0 0 0 34px #ff9e7a0c,0 0 0 72px #ff9e7a08}
+.voxel-copy{max-width:690px}
+.voxel-kicker{display:inline-flex;padding:4px 14px;border:1px solid #ff9e7a77;border-radius:99px;color:#ffb49a;font-size:.9rem;font-weight:700}
+.voxel-copy h2{font-size:clamp(1.9rem,4.2vw,3.1rem);line-height:1.55;margin:12px 0 8px;color:#fff}
+.voxel-lead{font-size:clamp(1.08rem,1.7vw,1.25rem);line-height:2.1;color:#ffd3b6;margin:0 0 16px}
+.voxel-copy>p:not(.voxel-lead){color:#ddcfdf;margin:0 0 18px;max-width:60em}
+.voxel-links{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0 24px}
+.voxel-links a{display:inline-flex;align-items:center;min-height:40px;padding:4px 14px;border:1px solid #ffffff35;border-radius:99px;background:#ffffff0c;color:#fff0e8;text-decoration:none;font-size:.93rem;font-weight:700;transition:background .2s,border-color .2s}
+.voxel-links a:hover{background:#2aa79b33;border-color:#7fd8c4}
+.voxel-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.voxel-cta{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:99px;background:#ff9e7a;color:#1b102b;font-weight:900;text-decoration:none;transition:translate .2s,background .2s}
+.voxel-cta:hover{translate:0 -2px;background:#ffd3b6}
+.voxel-source{color:#d9c8e2;text-underline-offset:5px;font-size:.94rem}
+.voxel-art{min-height:260px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;perspective:800px}
+.voxel-cube-field{width:min(100%,270px);aspect-ratio:1;display:grid;grid-template-columns:repeat(5,1fr);gap:7px;transform:rotateX(54deg) rotateZ(-38deg);transform-style:preserve-3d}
+.voxel-cube-field i{display:block;aspect-ratio:1;border-radius:5px;background:linear-gradient(145deg,#ffb49a,#b03a55);box-shadow:5px 6px 0 #71304f,8px 10px 18px #0005}
+.voxel-cube-field i:nth-child(3n){background:linear-gradient(145deg,#a3ead7,#2aa79b);box-shadow:5px 6px 0 #176b68,8px 10px 18px #0005}
+.voxel-cube-field i:nth-child(4n){background:linear-gradient(145deg,#e6c8ff,#8652ba);box-shadow:5px 6px 0 #54347e,8px 10px 18px #0005}
+.voxel-cube-field i:nth-child(5n){opacity:.3;transform:translateZ(18px) translateY(-7px)}
+.voxel-art>span{font:700 .72rem var(--mono,monospace);letter-spacing:.18em;color:#ffb49a}
+@media(max-width:800px){.voxel-card{grid-template-columns:1fr}.voxel-art{grid-row:1;min-height:190px}.voxel-cube-field{width:180px}.voxel-feature{padding-bottom:44px}}
+
 </style>
 <script type="application/ld+json" data-seo="1">{"@context":"https://schema.org","@type":"WebSite","name":"کتاب‌ها · AcidRiver","url":"https://thechurchofzacidriver.github.io/","inLanguage":"fa","author":{"@type":"Person","name":"AcidRiver","url":"https://github.com/thechurchofzacidriver"}}</script><script type="application/ld+json" data-seo="1">{"@context":"https://schema.org","@type":"CollectionPage","name":"کتاب‌ها","url":"https://thechurchofzacidriver.github.io/","inLanguage":"fa","description":"پژوهش‌های تطبیقی به فارسی، با ارجاع به منبع.","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Book","name":"نابرابری، زمین، مسکن، مالیات","url":"https://thechurchofzacidriver.github.io/inequality-book/","inLanguage":"fa","author":{"@type":"Person","name":"AcidRiver","url":"https://github.com/thechurchofzacidriver"}}},{"@type":"ListItem","position":2,"item":{"@type":"Book","name":"سرمایه‌گذاری خارجی و امنیت ملی: چین و آمریکا","url":"https://thechurchofzacidriver.github.io/china-us-fdi-booklet/book/","inLanguage":"fa","author":{"@type":"Person","name":"AcidRiver","url":"https://github.com/thechurchofzacidriver"}}},{"@type":"ListItem","position":3,"item":{"@type":"Book","name":"آموزش؛ حق یا امتیاز؟","url":"https://thechurchofzacidriver.github.io/china-edu-justice/","inLanguage":"fa","author":{"@type":"Person","name":"AcidRiver","url":"https://github.com/thechurchofzacidriver"}}}]}}</script><script type="application/ld+json" data-seo="1">{"@context":"https://schema.org","@type":"Person","name":"AcidRiver","url":"https://thechurchofzacidriver.github.io/","sameAs":["https://github.com/thechurchofzacidriver"]}</script></head>
 <body>
 <a class="skip" href="#books">سه کتاب برای خواندن</a>
 <nav class="topnav" aria-label="منوی اصلی"><div class="w"><a class="mark" href="#" aria-label="AcidRiver، بالای صفحه"><i aria-hidden="true"></i>AcidRiver</a>
-<ul><li><a href="#sophie">بازی دنیای سوفی</a></li><li><a href="#books">کتاب‌ها</a></li><li><a href="#lab">آزمایشگاه</a></li><li><a href="#trust">راستی‌آزمایی</a></li><li><a href="#skills">اسکیل‌ها</a></li><li><a href="method/">روش</a></li><li><a class="gh" href="https://github.com/thechurchofzacidriver">GitHub</a></li></ul></div></nav>
+<ul><li><a href="#books">کتاب‌ها</a></li><li><a href="#projects">بازی‌ها و آزمایشگاه‌ها</a></li><li><a href="#trust">روش راستی‌آزمایی</a></li><li><a href="#skills">اسکیل‌ها</a></li><li><a href="method/">روش</a></li><li><a class="gh" href="https://github.com/thechurchofzacidriver">GitHub</a></li></ul></div></nav>
 <header class="hero">
 
 <div class="w hw">
 <div>
 <h1>پژوهش، ابزار، آزمایش</h1>
 <p class="lead">AcidRiver جایی است برای کتاب‌های پژوهشیِ مستند، آزمایشگاه‌های تعاملی و ابزارهای باز؛ برای خواندن، آزمودن، نقد کردن و ادامه دادن.</p>
-<div class="hero-actions" aria-label="مسیرهای اصلی"><a href="#books">خواندن کتاب‌ها</a><a href="#lab">ورود به آزمایشگاه</a><a href="#skills">دیدن ابزارها</a></div>
+<div class="hero-actions" aria-label="مسیرهای اصلی"><a href="#books">خواندن کتاب‌ها</a><a href="#projects">بازی‌ها و آزمایشگاه‌ها</a><a href="#skills">دیدن ابزارها</a></div>
 </div>
 <div class="stage"></div>
 </div>
-<a class="cue" href="#books">کتاب‌ها، آزمایشگاه و ابزارها را کشف کنید <span aria-hidden="true">↓</span></a>
+<a class="cue" href="#books">کتاب‌ها، بازی‌ها و آزمایشگاه‌ها را کشف کنید <span aria-hidden="true">↓</span></a>
 </header>
 <main>
-<section class="sophie-feature w" id="sophie" aria-labelledby="sophie-title" data-reveal>
-  <div class="sophie-card">
-    <div class="sophie-copy">
-      <span class="sophie-kicker">یک تجربهٔ تعاملی از جهان فلسفه</span>
-      <h2 id="sophie-title">دنیای سوفی؛ معمای فلسفی</h2>
-      <p class="sophie-lead">اگر جهان هر روز همان‌قدر شگفت‌انگیز باشد که نخستین بار دیده‌ایمش، چه پرسش‌هایی از دل زندگی معمولی بیرون می‌آید؟</p>
-      <p>در این بازیِ روایی و تعاملی، همراه سوفی وارد مسیر پرسش‌های فلسفی می‌شوید؛ از فیلسوفان طبیعت و تمثیل غار افلاطون تا ارسطو، دکارت، کانت و مارکس. نامه‌ها و سرنخ‌ها را دنبال کنید، به معماها فکر کنید و مفاهیم دشوار را در دل یک جهان داستانی کشف کنید.</p>
-      <ul class="sophie-points" aria-label="ویژگی‌های بازی">
-        <li>۳۵ فصل فلسفی</li><li>روایت و کشف سرنخ</li><li>آزمایشگاه‌ها و معماهای تعاملی</li><li>رابط فارسی</li>
-      </ul>
-      <a class="sophie-cta" href="https://thechurchofzacidriver.github.io/sophies-world/">ورود به دنیای سوفی</a>
-    </div>
-    <div class="sophie-art" aria-hidden="true"><div class="sophie-orbit"><span class="sophie-question">؟</span></div><span class="sophie-caption">جهان را دوباره به پرسش بکش</span></div>
-  </div>
-</section>
+
 <section class="books w" id="books" aria-label="کتاب‌ها">
 <article class="entry" id="inequality" data-art="land" data-paper="#ffffff" data-reveal>
 <div class="niche"></div>
@@ -449,7 +465,49 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 </div>
 </article>
 </section>
-<section class="lab w" id="lab" aria-labelledby="lab-h" data-reveal>
+<section class="projects" id="projects" aria-labelledby="projects-title">
+  <div class="w projects-head"><h2 id="projects-title">بازی‌ها و آزمایشگاه‌ها</h2><p>تجربه‌های تعاملی برای اندیشیدن، کشف کردن و آزمودن ایده‌ها؛ در کنار کتاب‌ها و پژوهش‌ها.</p></div>
+  <section class="sophie-feature w" id="sophie" aria-labelledby="sophie-title" data-reveal>
+  <div class="sophie-card">
+    <div class="sophie-copy">
+      <span class="sophie-kicker">یک تجربهٔ تعاملی از جهان فلسفه</span>
+      <h2 id="sophie-title">دنیای سوفی؛ معمای فلسفی</h2>
+      <p class="sophie-lead">اگر جهان هر روز همان‌قدر شگفت‌انگیز باشد که نخستین بار دیده‌ایمش، چه پرسش‌هایی از دل زندگی معمولی بیرون می‌آید؟</p>
+      <p>در این بازیِ روایی و تعاملی، همراه سوفی وارد مسیر پرسش‌های فلسفی می‌شوید؛ از فیلسوفان طبیعت و تمثیل غار افلاطون تا ارسطو، دکارت، کانت و مارکس. نامه‌ها و سرنخ‌ها را دنبال کنید، به معماها فکر کنید و مفاهیم دشوار را در دل یک جهان داستانی کشف کنید.</p>
+      <ul class="sophie-points" aria-label="ویژگی‌های بازی">
+        <li>۳۵ فصل فلسفی</li><li>روایت و کشف سرنخ</li><li>آزمایشگاه‌ها و معماهای تعاملی</li><li>رابط فارسی</li>
+      </ul>
+      <a class="sophie-cta" href="https://thechurchofzacidriver.github.io/sophies-world/">ورود به دنیای سوفی</a>
+    </div>
+    <div class="sophie-art" aria-hidden="true"><div class="sophie-orbit"><span class="sophie-question">؟</span></div><span class="sophie-caption">جهان را دوباره به پرسش بکش</span></div>
+  </div>
+</section>
+  <section class="voxel-feature w" id="voxel" aria-labelledby="voxel-title" data-reveal>
+  <div class="voxel-card">
+    <div class="voxel-copy">
+      <span class="voxel-kicker">بازی هنری تعاملی · Voxel Studio</span>
+      <h2 id="voxel-title">استودیو جنبشی ریاضی؛ جهانی از مکعب‌های زنده</h2>
+      <p class="voxel-lead">هزاران مکعب ریز، سطح‌های ریاضی، فرکتال‌ها و مرجان می‌سازند؛ با لمس تو پراکنده می‌شوند و دوباره دقیق سر جای خود بازمی‌گردند.</p>
+      <p>Voxel Studio تجربه‌ای تعاملی در مرز بازی، ریاضیات و هنر مولد است. در بازی اصلی شکل‌ها را کشف کن، انرژی جمع کن و انفجار مکعب‌ها را ببین؛ بعد می‌توانی وارد روایت مستقل مکعب‌ها شوی، رقص کاراکتر مکعبی را تماشا کنی یا با ابزارهای ساخت سطح و فرکتال کار کنی.</p>
+      <div class="voxel-links" aria-label="بخش‌های Voxel Studio">
+        <a href="https://thechurchofzacidriver.github.io/voxel-studio/">بازی اصلی</a>
+        <a href="https://thechurchofzacidriver.github.io/voxel-studio/story.html">داستان مکعب‌ها</a>
+        <a href="https://thechurchofzacidriver.github.io/voxel-studio/dance.html">رقص مکعبی</a>
+        <a href="https://thechurchofzacidriver.github.io/voxel-studio/studio.html">ویرایشگر سطوح</a>
+        <a href="https://thechurchofzacidriver.github.io/voxel-studio/coral-studio.html">استودیوی فرکتال و مرجان</a>
+      </div>
+      <div class="voxel-actions">
+        <a class="voxel-cta" href="https://thechurchofzacidriver.github.io/voxel-studio/">ورود به Voxel Studio</a>
+        <a class="voxel-source" href="https://github.com/thechurchofzacidriver/voxel-studio">کد و مستندات پروژه در GitHub</a>
+      </div>
+    </div>
+    <div class="voxel-art" aria-hidden="true">
+      <div class="voxel-cube-field"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <span>FORM · MOVE · REFORM</span>
+    </div>
+  </div>
+</section>
+  <section class="lab w" id="lab" aria-labelledby="lab-h" data-reveal>
 <h2 id="lab-h">آزمایشگاه</h2>
 <div class="niche" id="lab-niche"><a href="https://thechurchofzacidriver.github.io/trilab-3d/" tabindex="-1" aria-hidden="true"><span class="cube"><i>∑<small>ریاضی</small></i><i>⚛︎<small>فیزیک</small></i><i>⚗︎<small>شیمی</small></i><i>∑<small>ریاضی</small></i><i>☉<small>نجوم</small></i><i>⚛︎<small>فیزیک</small></i></span></a><div class="solid" id="lab-solid" aria-hidden="true"></div></div>
 <div>
@@ -474,15 +532,12 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 <div class="more"><a href="https://github.com/thechurchofzacidriver/trilab-3d">کد و متن درس‌ها</a><a href="https://github.com/thechurchofzacidriver/trilab-3d/issues">گزارش خطا</a><a href="https://github.com/thechurchofzacidriver/trilab-3d/blob/main/LICENSE">مجوز</a></div>
 </div>
 </section>
+</section>
+
+
 <section class="trust w" id="trust" aria-labelledby="trust-h" data-reveal>
 <h2 id="trust-h">چگونه راستی‌آزمایی می‌شود</h2>
-<p class="sub">هر عدد مهم باید منبع، سال و تعریف داشته باشد و اختلاف منبع‌ها پنهان نماند. این‌ها شمارش‌های امروز (۲۱ آذر ۱۴۰۵) از خود ریپوها هستند، نه وعده.</p>
-<ul class="nums">
-<li><b data-count="340">۳۴۰</b><span>ادعا با منبع، سال و تعریف، در دفتر ادعاهای کتاب نابرابری</span></li>
-<li><b data-count="25">۲۵</b><span>اختلاف میان منبع‌ها، ثبت‌شده با تصمیم دربارهٔ هر کدام</span></li>
-<li><b data-count="90">۹۰</b><span>تغییر ثبت‌شده در تاریخچهٔ سه ریپوی کتاب‌ها</span></li>
-<li><b data-count="3">۳</b><span>کتاب باز، با متن، داده و تغییرنامه در گیت‌هاب</span></li>
-</ul>
+<p class="sub">روش کار روشن است: ادعاها منبع و تعریف می‌گیرند، اختلاف‌ها ثبت می‌شوند و اصلاح‌ها در تغییرنامه باقی می‌مانند. جزئیات این فرایند در ادامه آمده است.</p>
 <ol class="steps">
 <li><b>ادعا ثبت می‌شود</b><span>هر ادعای مهم کد، منبع، سال و تعریف می‌گیرد و وضعیتش (تأییدشده، با قید، نیازمند منبع، مورد اختلاف، ردشده) معلوم است.</span></li>
 <li><b>اختلاف پنهان نمی‌شود</b><span>اگر دو منبع با هم نمی‌خوانند، هر دو و تصمیم نویسنده ثبت می‌شود و ادعای مناقشه‌دار نشان‌دار می‌ماند.</span></li>
