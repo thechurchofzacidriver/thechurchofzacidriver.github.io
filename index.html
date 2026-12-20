@@ -315,6 +315,16 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 .niche{--w:min(52vw,220px);width:min(100%,440px);margin-inline:auto}
 .why h2{position:static}.niche{position:relative!important;top:0}.books{padding-block:60px 8px}}
 @media(max-height:620px) and (min-width:801px){.hero{min-height:560px}}
+/* tabs */
+.tabbar{position:sticky;top:72px;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.tabbar [role=tablist]{display:flex;gap:8px;overflow-x:auto;padding:10px 0;scrollbar-width:none}.tabbar [role=tablist]::-webkit-scrollbar{display:none}
+.tabbar [role=tab]{flex:none;min-height:46px;padding:0 22px;border-radius:99px;border:1px solid var(--line);background:var(--soft);color:var(--mut);font:inherit;font-weight:800;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.tabbar [role=tab]:hover{color:var(--ink);border-color:var(--ink)}
+.tabbar [role=tab][aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tabs{scroll-padding-top:150px}.tabs .panel{display:none}.tabs .panel.on{display:block;animation:pin .45s var(--out)}
+.tabs .books{padding-top:36px}
+@media(max-width:640px){.tabbar [role=tablist]{gap:4px}.tabbar [role=tab]{padding:0 10px;font-size:.8rem;min-height:44px}}
+@keyframes pin{from{opacity:0;translate:0 10px}to{opacity:1;translate:0 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.js [data-reveal]{opacity:1;translate:none}.sun{translate:none}.slot.hot,.slot:focus-visible{--lift:0px;--rx:0deg}}
 @media print{.cue,.stage,.niche{display:none}.js [data-reveal]{opacity:1}}
 
@@ -391,6 +401,7 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 </header>
 <main>
 
+<div class="panel" id="p-books" data-hash="books" data-label="کتاب‌ها">
 <section class="books w" id="books" aria-label="کتاب‌ها">
 <article class="entry" id="inequality" data-art="land" data-paper="#ffffff" data-reveal>
 <div class="niche"></div>
@@ -489,6 +500,8 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 </div>
 </article>
 </section>
+</div>
+<div class="panel" id="p-projects" data-hash="projects" data-label="بازی‌ها و آزمایشگاه‌ها">
 <section class="projects" id="projects" aria-labelledby="projects-title">
   <div class="w projects-head"><h2 id="projects-title">بازی‌ها و آزمایشگاه‌ها</h2><p>تجربه‌های تعاملی برای اندیشیدن، کشف کردن و آزمودن ایده‌ها؛ در کنار کتاب‌ها و پژوهش‌ها.</p></div>
   <section class="sophie-feature w" id="sophie" aria-labelledby="sophie-title" data-reveal>
@@ -585,19 +598,8 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 </section>
 
 
-<section class="trust w" id="trust" aria-labelledby="trust-h" data-reveal>
-<h2 id="trust-h">چگونه راستی‌آزمایی می‌شود</h2>
-<p class="sub">روش کار روشن است: ادعاها منبع و تعریف می‌گیرند، اختلاف‌ها ثبت می‌شوند و اصلاح‌ها در تغییرنامه باقی می‌مانند. جزئیات این فرایند در ادامه آمده است.</p>
-<ol class="steps">
-<li><b>ادعا ثبت می‌شود</b><span>هر ادعای مهم کد، منبع، سال و تعریف می‌گیرد و وضعیتش (تأییدشده، با قید، نیازمند منبع، مورد اختلاف، ردشده) معلوم است.</span></li>
-<li><b>اختلاف پنهان نمی‌شود</b><span>اگر دو منبع با هم نمی‌خوانند، هر دو و تصمیم نویسنده ثبت می‌شود و ادعای مناقشه‌دار نشان‌دار می‌ماند.</span></li>
-<li><b>خطا اصلاح و نوشته می‌شود</b><span>اصلاح‌ها در تغییرنامه می‌آیند، با اینکه چه چیزی تغییر کرد و چرا. هر کس می‌تواند خطا گزارش کند.</span></li>
-</ol>
-<p class="note">روش کامل، حدِّ ادعا و نقش هوش مصنوعی در <a href="method/">صفحهٔ روش</a> آمده است.</p>
-</section>
-<section class="why" aria-labelledby="why">
-<div class="w"><h2 id="why">چرا این کتاب‌ها را می‌نویسم</h2><div class="txt"><p>این کتاب‌ها با کمک دستیار هوش مصنوعی پژوهش و نگاشته شده‌اند و خودشان یک آزمایش‌اند: با دستورالعمل کاریِ دقیق، گردآوری داده‌ی پژوهشی و سامان دادن به داده و تحلیل، کتابی که هوش مصنوعی در نوشتنش کمک کرده تا کجا می‌تواند دقیق‌تر و برای هدفی مشخص، مانند سیاست‌گذاری، به‌کارآمدتر شود؟</p><p>هنوز در حال آزمودنم و امیدوارم متخصصان هر حوزه این راه را کامل‌تر کنند. کسی که رشته‌اش را خوب می‌شناسد ولی با این ابزارها آشنا نیست، شاید نداند چه اندازه از ماه‌ها وقتِ گردآوری و مرتب کردن داده آزاد می‌شود؛ همان وقت را می‌توان صرف پختگی تحلیل و نثر کرد.</p><p>بزرگ‌ترین دشواری من در همه‌ی این کتاب‌ها فارسی است: این‌که معنا دقیق و طبیعی برسد و متن خام نماند.</p><p>متن، داده‌ها و ردّ منبع‌ها باز است تا دانشجو، پژوهشگر و سیاست‌گذار آن‌ها را به کار ببرد، بیازماید و نفر بعدی از جای جلوتری آغاز کند. این پیش‌نویس‌ها داوری مستقل تخصصی نشده‌اند؛ خطا و منبع بهتر را گزارش کنید.</p></div></div>
-</section>
+</div>
+<div class="panel" id="p-skills" data-hash="skills" data-label="اسکیل‌ها">
 <section class="tools" id="skills" aria-labelledby="skills-h">
 <div class="w"><h2 id="skills-h">اسکیل‌های پشت کتاب‌ها</h2>
 <p class="sub">کتاب‌ها با اسکیل (دستورالعمل کاریِ ماژولار برای Claude) نوشته شده‌اند و سه ابزار زبان و پژوهش هم کنارشان هست. همه‌ی آن‌ها در گیت‌هاب باز هستند تا بتوانید بخوانید، بیازمایید و برای کار خودتان بردارید.</p>
@@ -613,12 +615,28 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 </ul>
 <a class="prof" href="https://github.com/thechurchofzacidriver">همه‌ی ریپوها در پروفایل گیت‌هاب ←</a></div>
 </section>
+</div>
+<div class="panel" id="p-method" data-hash="trust" data-label="روش و نقد">
+<section class="trust w" id="trust" aria-labelledby="trust-h" data-reveal>
+<h2 id="trust-h">چگونه راستی‌آزمایی می‌شود</h2>
+<p class="sub">روش کار روشن است: ادعاها منبع و تعریف می‌گیرند، اختلاف‌ها ثبت می‌شوند و اصلاح‌ها در تغییرنامه باقی می‌مانند. جزئیات این فرایند در ادامه آمده است.</p>
+<ol class="steps">
+<li><b>ادعا ثبت می‌شود</b><span>هر ادعای مهم کد، منبع، سال و تعریف می‌گیرد و وضعیتش (تأییدشده، با قید، نیازمند منبع، مورد اختلاف، ردشده) معلوم است.</span></li>
+<li><b>اختلاف پنهان نمی‌شود</b><span>اگر دو منبع با هم نمی‌خوانند، هر دو و تصمیم نویسنده ثبت می‌شود و ادعای مناقشه‌دار نشان‌دار می‌ماند.</span></li>
+<li><b>خطا اصلاح و نوشته می‌شود</b><span>اصلاح‌ها در تغییرنامه می‌آیند، با اینکه چه چیزی تغییر کرد و چرا. هر کس می‌تواند خطا گزارش کند.</span></li>
+</ol>
+<p class="note">روش کامل، حدِّ ادعا و نقش هوش مصنوعی در <a href="method/">صفحهٔ روش</a> آمده است.</p>
+</section>
+<section class="why" aria-labelledby="why">
+<div class="w"><h2 id="why">چرا این کتاب‌ها را می‌نویسم</h2><div class="txt"><p>این کتاب‌ها با کمک دستیار هوش مصنوعی پژوهش و نگاشته شده‌اند و خودشان یک آزمایش‌اند: با دستورالعمل کاریِ دقیق، گردآوری داده‌ی پژوهشی و سامان دادن به داده و تحلیل، کتابی که هوش مصنوعی در نوشتنش کمک کرده تا کجا می‌تواند دقیق‌تر و برای هدفی مشخص، مانند سیاست‌گذاری، به‌کارآمدتر شود؟</p><p>هنوز در حال آزمودنم و امیدوارم متخصصان هر حوزه این راه را کامل‌تر کنند. کسی که رشته‌اش را خوب می‌شناسد ولی با این ابزارها آشنا نیست، شاید نداند چه اندازه از ماه‌ها وقتِ گردآوری و مرتب کردن داده آزاد می‌شود؛ همان وقت را می‌توان صرف پختگی تحلیل و نثر کرد.</p><p>بزرگ‌ترین دشواری من در همه‌ی این کتاب‌ها فارسی است: این‌که معنا دقیق و طبیعی برسد و متن خام نماند.</p><p>متن، داده‌ها و ردّ منبع‌ها باز است تا دانشجو، پژوهشگر و سیاست‌گذار آن‌ها را به کار ببرد، بیازماید و نفر بعدی از جای جلوتری آغاز کند. این پیش‌نویس‌ها داوری مستقل تخصصی نشده‌اند؛ خطا و منبع بهتر را گزارش کنید.</p></div></div>
+</section>
 <section class="crit w" id="crit" aria-labelledby="crit-h" data-reveal>
 <div class="box"><div><h2 id="crit-h">نقد کنید</h2><p>این‌ها پیش‌نویس‌اند و داوری مستقل تخصصی نشده‌اند. خطای عدد، منبع بهتر یا ایرادی در استدلال را با ذکر فصل و کد ادعا بنویسید؛ همه‌ی گزارش‌ها دیده می‌شوند.</p></div>
 <ul><li><a href="https://github.com/thechurchofzacidriver/inequality-book/issues">گزارش خطا یا نقد: کتاب نابرابری</a></li>
 <li><a href="https://github.com/thechurchofzacidriver/china-us-fdi-booklet/issues">گزارش خطا یا نقد: کتابچهٔ FDI</a></li>
 <li><a href="https://github.com/thechurchofzacidriver/china-edu-justice-book/issues">گزارش خطا یا نقد: آموزش؛ حق یا امتیاز؟</a></li></ul></div>
 </section>
+</div>
 </main>
 <footer><div class="w"><span class="mark"><i aria-hidden="true"></i>AcidRiver</span><p>مجوز متن‌ها: CC BY-NC 4.0 · استفاده‌ی غیرتجاری با ذکر نام آزاد است. این تحلیل‌ها مشاوره‌ی حقوقی نیستند.</p><a href="https://github.com/thechurchofzacidriver">GitHub</a></div></footer>
 <script>
@@ -671,6 +689,38 @@ if(!calm.matches){
 }
 
 
+/* tabs: books / games / skills / method */
+(()=>{
+  const panels=[...document.querySelectorAll('main>.panel')];if(panels.length<2)return;
+  const main=$('main'),root=document.documentElement;root.classList.add('tabs');
+  const ids=new Map();panels.forEach(p=>{ids.set(p.dataset.hash,p);p.querySelectorAll('[id]').forEach(n=>ids.set(n.id,p))});
+  const bar=el('tabbar','<div class="w"><div role="tablist" aria-label="بخش‌های صفحه"></div></div>');
+  const list=$('[role=tablist]',bar);
+  const tabs=panels.map(p=>{const b=el('','','button');b.type='button';b.role='tab';b.id='t-'+p.id;b.textContent=p.dataset.label;
+    b.setAttribute('aria-controls',p.id);p.setAttribute('role','tabpanel');p.setAttribute('aria-labelledby',b.id);list.append(b);return b});
+  main.prepend(bar);
+  const show=p=>{panels.forEach((q,i)=>{const on=q===p;q.classList.toggle('on',on);tabs[i].setAttribute('aria-selected',on);tabs[i].tabIndex=on?0:-1;if(on){const t=tabs[i],r=t.getBoundingClientRect(),c=list.getBoundingClientRect();list.scrollLeft+=r.left+r.width/2-(c.left+c.width/2)}})};
+  const go=(id,push)=>{
+    const p=ids.get(id);if(!p)return false;show(p);
+    if(push&&location.hash!=='#'+id)history.pushState(null,'','#'+id);
+    const t=document.getElementById(id);
+    const bh=calm.matches?'auto':'smooth';requestAnimationFrame(()=>{if(t&&id!==p.dataset.hash)t.scrollIntoView({behavior:bh});else scrollTo({top:main.offsetTop-71,behavior:bh})});
+    return true;
+  };
+  tabs.forEach((b,i)=>{
+    b.addEventListener('click',()=>{show(panels[i]);history.replaceState(null,'','#'+panels[i].dataset.hash);
+      if(scrollY>main.offsetTop-72)scrollTo({top:main.offsetTop-72+1,behavior:'auto'})});
+    b.addEventListener('keydown',e=>{const d={ArrowLeft:1,ArrowRight:-1}[e.key];if(e.key==='Home'||e.key==='End'){e.preventDefault();const n=tabs[e.key==='Home'?0:tabs.length-1];n.focus();n.click();return}
+      if(!d)return;e.preventDefault();const n=tabs[(i+d+tabs.length)%tabs.length];n.focus();n.click()});
+  });
+  document.addEventListener('click',e=>{
+    const a=e.target.closest?.('a[href^="#"]');if(!a||e.defaultPrevented||e.metaKey||e.ctrlKey||e.shiftKey)return;
+    const id=decodeURIComponent(a.getAttribute('href').slice(1));if(id&&ids.has(id)){e.preventDefault();go(id,true)}
+  });
+  addEventListener('popstate',()=>{go(decodeURIComponent(location.hash.slice(1)),false)||show(panels[0])});
+  const first=ids.get(decodeURIComponent(location.hash.slice(1)));show(first||panels[0]);
+  if(first&&location.hash.length>1)addEventListener('load',()=>go(decodeURIComponent(location.hash.slice(1)),false),{once:true});
+})();
 /* nav state + current section */
 (()=>{
   const nav=$('.topnav');const on=()=>nav.classList.toggle('on',scrollY>8);on();addEventListener('scroll',on,{passive:true});
