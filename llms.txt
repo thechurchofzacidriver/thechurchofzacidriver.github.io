@@ -11,6 +11,10 @@
 ## آزمایشگاه / Lab
 - [پدیدار · TriLab 3D](https://thechurchofzacidriver.github.io/trilab-3d/): آزمایشگاه سه‌بعدی ریاضی، فیزیک، شیمی و نجوم با درس فارسی و انگلیسی. Interactive 3D math, physics, chemistry and astronomy lab. Source: https://github.com/thechurchofzacidriver/trilab-3d
 
+## ابزارها / Tools
+- [Chroma · سینتی‌سایزر ترکیبی](https://thechurchofzacidriver.github.io/Hybrid-Web-Synthesizer/): FM، ویوتیبل، مودال و آنالوگ با سکوئنسر ۳۲ قدمی، در مرورگر. Zero-dependency hybrid web synthesizer. Source: https://github.com/thechurchofzacidriver/Hybrid-Web-Synthesizer
+- [اطلس از نو](https://thechurchofzacidriver.github.io/Atlas-az-no/): ۵۰۰ پرامپت برای تبدیل عکس به کاراکتر کلکسیونی سه‌بعدی. Photo-to-collectible-character prompt engine. Source: https://github.com/thechurchofzacidriver/Atlas-az-no
+
 ## روش و قاعدهٔ ادعا / Method
 - [روش کار](https://thechurchofzacidriver.github.io/method/): هر ادعا وضعیتی دارد (تأییدشده، با قید، نیازمند منبع، مورد اختلاف، ردشده) و منبعش ثبت می‌شود. برای نقل‌قول، وضعیت ادعا را هم بیاورید.
 
