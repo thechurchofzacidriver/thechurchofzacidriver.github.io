@@ -306,6 +306,21 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 .niche{--w:min(52vw,220px);width:min(100%,440px);margin-inline:auto}
 .why h2{position:static}.niche{position:relative!important;top:0}.books{padding-block:60px 8px}}
 @media(max-height:620px) and (min-width:801px){.hero{min-height:560px}}
+/* hero stats + archive (gold) critique tab */
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;list-style:none;margin:30px 0 0;padding:20px 0 0;border-top:1px solid var(--line);max-width:30em}
+.hero-stats b{display:block;font-size:1.7rem;line-height:1.3;font-weight:800;color:var(--ink)}.hero-stats span{font-size:.92rem;color:var(--mut)}
+.hw .w-word{display:inline-block}
+#p-crit{--ink:#ece8df;--bg:#0c0e12;--card:#13161d;--soft:#191d27;--line:#ece8df1f;--mut:#989ca8;--gold:#c8a45d;--shadow:0 24px 60px #0008;position:relative;background:var(--bg);color:var(--ink);padding-block:24px 48px;margin-top:0}
+#p-crit::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.05;background-image:radial-gradient(var(--ink) .7px,transparent .7px);background-size:18px 18px}
+#p-crit .cx{position:relative}
+#p-crit .cx-head h2{color:var(--ink)}
+#p-crit .cx-head h2::after{content:"";display:block;width:56px;height:3px;margin-top:12px;border-radius:3px;background:var(--gold)}
+#p-crit .cx-kinds b{color:var(--gold)}
+#p-crit .cx-kinds li,#p-crit .composer{background:var(--card);border-color:var(--line)}
+#p-crit .composer .chip input:checked+span{background:var(--gold);border-color:var(--gold);color:#0c0e12}
+#p-crit .composer .chip input:focus-visible+span,#p-crit .composer select:focus-visible,#p-crit .composer input:focus-visible,#p-crit .composer textarea:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+#p-crit .cx-act .go{background:var(--gold);border-color:var(--gold);color:#0c0e12}#p-crit .cx-act .go:hover{filter:brightness(1.08)}
+#p-crit .cx-act button{border-color:var(--line);color:var(--ink)}#p-crit .cx-act button:hover{border-color:var(--gold)}
 /* critique composer */
 .cx{padding-block:56px 24px}
 .cx-head h2{font-size:clamp(1.7rem,3.6vw,2.4rem);font-weight:800;margin:0 0 10px}.cx-head p{margin:0;max-width:46em;color:var(--mut)}
@@ -407,6 +422,7 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 <h1>پژوهش، ابزار، آزمایش</h1>
 <p class="lead">AcidRiver جایی است برای کتاب‌های پژوهشیِ مستند، آزمایشگاه‌های تعاملی و ابزارهای باز؛ برای خواندن، آزمودن، نقد کردن و ادامه دادن.</p>
 <div class="hero-actions" aria-label="مسیرهای اصلی"><a href="#books">کتاب‌ها</a><a href="#projects">بازی‌ها و آزمایشگاه‌ها</a><a href="#crit">نقد و گزارش خطا</a></div>
+<ul class="hero-stats" aria-label="در یک نگاه"><li><b data-count="3">۳</b><span>کتاب باز</span></li><li><b data-count="8">۸</b><span>اسکیل Claude</span></li><li><b data-count="5">۵</b><span>بازی و ابزار</span></li></ul>
 </div>
 <div class="stage"></div>
 </div>
@@ -605,7 +621,7 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
       <h2 id="chroma-title">کروما؛ سینتی‌سایزر ترکیبی در مرورگر</h2>
       <p class="tool-lead">یک ساز کامل با چهار موتور صدا، رشته‌ای از مدولاسیون و سکوئنسر ۳۲ قدمی؛ فقط یک صفحه، بدون نصب و بدون کتابخانه‌ی بیرونی.</p>
       <p>موتور FM شش‌اپراتوره با دوازده الگوریتم، موتور مودال، ویوتیبل و آنالوگ، دو فیلتر، ماتریس مدولاسیون، آرپژیاتور و افکت‌های استریو در یک AudioWorklet اجرا می‌شود. با کیبورد، ماوس یا MIDI و MPE بنوازید، پچ بسازید و ضبط کنید.</p>
-      <ul class="tool-points" aria-label="ویژگی‌ها"><li>FM · Wavetable · Modal · Analog</li><li>سکوئنسر ۳۲ قدمی</li><li>۲۲ پچ آماده</li><li>MIDI و MPE</li><li>ضبط خروجی</li></ul>
+      <ul class="tool-points" aria-label="ویژگی‌ها"><li>FM · Wavetable · Modal · Analog</li><li>سکوئنسر ۳۲ قدمی</li><li>۲۳ پچ آماده</li><li>درام‌کیت ۵ صدایی</li><li>MIDI و MPE</li><li>ضبط خروجی</li></ul>
       <div class="tool-actions"><a class="tool-cta" href="https://thechurchofzacidriver.github.io/Hybrid-Web-Synthesizer/">نواختن با کروما</a><a class="tool-source" href="https://github.com/thechurchofzacidriver/Hybrid-Web-Synthesizer">کد و مستندات در GitHub</a></div>
     </div>
     <a class="tool-art" href="https://thechurchofzacidriver.github.io/Hybrid-Web-Synthesizer/" tabindex="-1" aria-hidden="true"><img src="assets/og-synth.png" width="1200" height="630" loading="lazy" alt="پیش‌نمایش سینتی‌سایزر کروما"></a>
@@ -738,6 +754,13 @@ if(!calm.matches){
 }
 
 
+/* hero title: word by word */
+(()=>{
+  const h=$('.hw h1');if(!h||calm.matches||!h.animate)return;
+  const words=h.textContent.trim().split(/\s+/);h.setAttribute('aria-label',words.join(' '));h.textContent='';
+  words.forEach((w,i)=>{const sp=document.createElement('span');sp.className='w-word';sp.setAttribute('aria-hidden','true');sp.textContent=w;h.append(sp,i<words.length-1?' ':'');
+    sp.animate([{opacity:0,translate:'0 14px',filter:'blur(6px)'},{opacity:1,translate:'0 0',filter:'blur(0)'}],{duration:700,delay:60+i*90,easing:'cubic-bezier(.22,1,.36,1)',fill:'backwards'})});
+})();
 /* tabs: books / games / skills / method */
 (()=>{
   const panels=[...document.querySelectorAll('main>.panel')];if(panels.length<2)return;
