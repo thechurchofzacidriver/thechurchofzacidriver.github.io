@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t d">
+<title id="t">زبانِ رهایی</title>
+<desc id="d">تبارشناسی واقع‌گرایی سیاسی در الهیات انقلابی امام خمینی؛ پژوهش و نگارش محمد رودگلی</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d6ccb8"/><stop offset="1" stop-color="#b8c8b8"/></linearGradient>
+<linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#1e5240"/><stop offset=".5" stop-color="#8e4025"/><stop offset="1" stop-color="#7f5e1c"/></linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<rect x="48" y="48" width="1104" height="534" rx="28" fill="#f2ecdf" fill-opacity=".62" stroke="#8d816b" stroke-opacity=".55" stroke-width="2"/>
+<path d="M105 160 H1095" stroke="url(#line)" stroke-width="5"/>
+<g font-family="Tahoma, Arial, sans-serif" text-anchor="middle">
+<text x="600" y="250" font-size="68" font-weight="700" fill="#1f222a" direction="rtl">زبانِ رهایی</text>
+<text x="600" y="320" font-size="31" fill="#153d2f" direction="rtl">تبارشناسیِ واقع‌گراییِ سیاسی</text>
+<text x="600" y="370" font-size="31" fill="#153d2f" direction="rtl">در الهیاتِ انقلابیِ امام خمینی</text>
+<text x="600" y="470" font-size="24" fill="#6f2f19" direction="rtl">پژوهش و نگارش: محمد رودگلی</text>
+</g>
+<text x="110" y="520" text-anchor="start" font-family="Tahoma, Arial, sans-serif" font-size="18" fill="#5e5a50">RESEARCH EDITION · 7.0 · 2026</text>
+</svg>
