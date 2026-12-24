@@ -389,9 +389,13 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 .tool-feature{padding-block:0 62px}
 .tool-card{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(240px,.85fr);gap:clamp(24px,5vw,56px);align-items:center;padding:clamp(26px,5vw,56px);border-radius:32px;color:#eaf2f7;box-shadow:0 18px 44px -24px #1d2b3a88}
 .synth-card{background:linear-gradient(125deg,#06080f,#0b1424 58%,#1c0b21)}
+.sampler-card{background:linear-gradient(125deg,#07080d,#10121c 58%,#241407)}
 .atlas-card{background:linear-gradient(125deg,#0B1D33,#13294B 60%,#3B1F33)}
 .tool-kicker{display:inline-flex;padding:4px 14px;border:1px solid;border-radius:99px;font-size:.9rem;font-weight:700}
 .synth-card .tool-kicker{color:#7df0ff;border-color:#00e5ff77}
+.sampler-card .tool-kicker{color:#ffd07a;border-color:#ffb02077}
+.sampler-card .tool-lead{color:#ffe2b0}
+.sampler-card .tool-cta{background:#ffb020}.sampler-card .tool-cta:hover{background:#ffd07a}
 .atlas-card .tool-kicker{color:#ffb49a;border-color:#ff9e7a77}
 .tool-copy{max-width:690px}.tool-copy h2{font-size:clamp(1.9rem,4.2vw,3.1rem);line-height:1.55;margin:12px 0 8px;color:#fff}
 .tool-lead{font-size:clamp(1.08rem,1.7vw,1.25rem);line-height:2.1;margin:0 0 16px}
@@ -422,7 +426,7 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 <h1>پژوهش، ابزار، آزمایش</h1>
 <p class="lead">AcidRiver جایی است برای کتاب‌های پژوهشیِ مستند، آزمایشگاه‌های تعاملی و ابزارهای باز؛ برای خواندن، آزمودن، نقد کردن و ادامه دادن.</p>
 <div class="hero-actions" aria-label="مسیرهای اصلی"><a href="#books">کتاب‌ها</a><a href="#projects">بازی‌ها و آزمایشگاه‌ها</a><a href="#crit">نقد و گزارش خطا</a></div>
-<ul class="hero-stats" aria-label="در یک نگاه"><li><b data-count="4">۴</b><span>کتاب باز</span></li><li><b data-count="8">۸</b><span>اسکیل Claude</span></li><li><b data-count="5">۵</b><span>بازی و ابزار</span></li></ul>
+<ul class="hero-stats" aria-label="در یک نگاه"><li><b data-count="4">۴</b><span>کتاب باز</span></li><li><b data-count="8">۸</b><span>اسکیل Claude</span></li><li><b data-count="6">۶</b><span>بازی و ابزار</span></li></ul>
 </div>
 <div class="stage"></div>
 </div>
@@ -671,6 +675,19 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
       <div class="tool-actions"><a class="tool-cta" href="https://thechurchofzacidriver.github.io/Hybrid-Web-Synthesizer/">نواختن با کروما</a><a class="tool-source" href="https://github.com/thechurchofzacidriver/Hybrid-Web-Synthesizer">کد و مستندات در GitHub</a></div>
     </div>
     <a class="tool-art" href="https://thechurchofzacidriver.github.io/Hybrid-Web-Synthesizer/" tabindex="-1" aria-hidden="true"><img src="assets/og-synth.png" width="1200" height="630" loading="lazy" alt="پیش‌نمایش سینتی‌سایزر کروما"></a>
+  </div>
+</section>
+  <section class="tool-feature w" id="sampler" aria-labelledby="sampler-title" data-reveal>
+  <div class="tool-card sampler-card">
+    <div class="tool-copy">
+      <span class="tool-kicker">ساز اجرای زنده · SP-CHROMA DJS</span>
+      <h2 id="sampler-title">SP-CHROMA؛ سمپلر و درام‌ماشین برای اجرای زنده</h2>
+      <p class="tool-lead">شانزده پد، سکوئنسر و سینتِ بیس در یک صفحه؛ برای ساختن ضرب و عوض‌کردن حال‌وهوا وسط اجرا، بدون نصب.</p>
+      <p>الگوهای A تا D، چهار صحنه و ست‌های آماده برای House، Techno، Garage و Trap. تغییرها سر میزان اعمال می‌شوند؛ فیلتر و echo لحظه‌ای، قفل اجرا، MIDI Learn، tap tempo و ضبط اجرا هم دارد.</p>
+      <ul class="tool-points" aria-label="ویژگی‌ها"><li>۱۶ پد</li><li>Bass Synth</li><li>صحنه‌ها و ست آماده</li><li>افکت لحظه‌ای</li><li>MIDI</li><li>آفلاین (PWA)</li></ul>
+      <div class="tool-actions"><a class="tool-cta" href="https://thechurchofzacidriver.github.io/sp-chroma-djs/">اجرا با SP-CHROMA</a><a class="tool-source" href="https://github.com/thechurchofzacidriver/sp-chroma-djs">کد و مستندات در GitHub</a></div>
+    </div>
+    <a class="tool-art" href="https://thechurchofzacidriver.github.io/sp-chroma-djs/" tabindex="-1" aria-hidden="true"><img src="assets/og-sampler.png" width="1200" height="630" loading="lazy" alt="پیش‌نمایش سمپلر SP-CHROMA DJS"></a>
   </div>
 </section>
   <section class="tool-feature w" id="atlas" aria-labelledby="atlas-title" data-reveal>

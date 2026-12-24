@@ -13,6 +13,7 @@
 
 ## ابزارها / Tools
 - [Chroma · سینتی‌سایزر ترکیبی](https://thechurchofzacidriver.github.io/Hybrid-Web-Synthesizer/): FM، ویوتیبل، مودال و آنالوگ با سکوئنسر ۳۲ قدمی، در مرورگر. Zero-dependency hybrid web synthesizer. Source: https://github.com/thechurchofzacidriver/Hybrid-Web-Synthesizer
+- [SP-CHROMA DJS](https://thechurchofzacidriver.github.io/sp-chroma-djs/): سمپلر، درام‌ماشین و بیس‌سینت برای اجرای زنده در مرورگر. Live web sampler, drum machine and bass synth (PWA). Source: https://github.com/thechurchofzacidriver/sp-chroma-djs
 - [اطلس از نو](https://thechurchofzacidriver.github.io/Atlas-az-no/): ۵۰۰ پرامپت برای تبدیل عکس به کاراکتر کلکسیونی سه‌بعدی. Photo-to-collectible-character prompt engine. Source: https://github.com/thechurchofzacidriver/Atlas-az-no
 
 ## روش و قاعدهٔ ادعا / Method
