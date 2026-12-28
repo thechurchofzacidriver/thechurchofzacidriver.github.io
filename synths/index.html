@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0F1722">
+<title>سینث‌خانه · AcidRiver</title>
+<meta name="description" content="کروما، SP-CHROMA و SP-GRAVITY: سینتی‌سایزر، سمپلر و سینتِ بیس برای نواختن و اجرای زنده در مرورگر، بدون نصب.">
+<link rel="canonical" href="https://thechurchofzacidriver.github.io/synths/">
+<meta property="og:type" content="website"><meta property="og:locale" content="fa_IR"><meta property="og:site_name" content="AcidRiver">
+<meta property="og:title" content="سینث‌خانه · سه ساز باز در مرورگر">
+<meta property="og:description" content="کروما، SP-CHROMA و SP-GRAVITY: سینتی‌سایزر، سمپلر و سینتِ بیس برای نواختن و اجرای زنده در مرورگر، بدون نصب.">
+<meta property="og:url" content="https://thechurchofzacidriver.github.io/synths/">
+<meta property="og:image" content="https://thechurchofzacidriver.github.io/assets/og-synths.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="سینث‌خانه · سه ساز باز در مرورگر"><meta name="twitter:description" content="کروما، SP-CHROMA و SP-GRAVITY: سینتی‌سایزر، سمپلر و سینتِ بیس برای نواختن و اجرای زنده در مرورگر، بدون نصب.">
+<meta name="twitter:image" content="https://thechurchofzacidriver.github.io/assets/og-synths.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Cpath d=%27M16 2a14 14 0 1 1-14 14A14 14 0 0 1 16 2z%27 fill=%27%23CF4452%27/%3E%3Cpath d=%27M2 16A14 14 0 0 1 16 2v14z%27 fill=%27%23F1D273%27/%3E%3C/svg%3E">
+<link rel="preload" href="../assets/vazirmatn.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:V;src:url(../assets/vazirmatn.woff2) format("woff2");font-weight:100 900}
+:root{--out:cubic-bezier(.22,1,.36,1);color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:V,Tahoma,sans-serif;background:#0b0f17;color:#eaf2f7;line-height:2;overflow-x:hidden}
+a{color:inherit}h1,h2{text-wrap:balance;margin:0}:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}
+.top{display:flex;justify-content:space-between;align-items:center;min-height:72px;gap:16px}
+.top a{text-decoration:none;font-weight:800;min-height:44px;display:inline-flex;align-items:center}
+header.intro{padding-block:28px 36px}
+header.intro h1{font-size:clamp(2.6rem,8vw,4.6rem);line-height:1.5;font-weight:800}
+header.intro p{margin:0;max-width:40em;color:#aab6c8;font-size:1.1rem}
+.jump{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.jump a{padding:6px 18px;border:1px solid #ffffff30;border-radius:99px;text-decoration:none;font-weight:700}
+.jump a:hover{border-color:#fff}
+.tool-feature{scroll-margin-top:16px}
+footer{border-top:1px solid #ffffff18;padding-block:24px 40px;color:#8b95aa;font-size:.92rem}
+/* featured: CHROMA synth + Atlas az-no */
+.tool-feature{padding-block:0 62px}
+.tool-card{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(240px,.85fr);gap:clamp(24px,5vw,56px);align-items:center;padding:clamp(26px,5vw,56px);border-radius:32px;color:#eaf2f7;box-shadow:0 18px 44px -24px #1d2b3a88}
+.synth-card{background:linear-gradient(125deg,#06080f,#0b1424 58%,#1c0b21)}
+.sampler-card{background:linear-gradient(125deg,#07080d,#10121c 58%,#241407)}
+.atlas-card{background:linear-gradient(125deg,#0B1D33,#13294B 60%,#3B1F33)}
+.tool-kicker{display:inline-flex;padding:4px 14px;border:1px solid;border-radius:99px;font-size:.9rem;font-weight:700}
+.synth-card .tool-kicker{color:#7df0ff;border-color:#00e5ff77}
+.sampler-card .tool-kicker{color:#ffd07a;border-color:#ffb02077}
+.sampler-card .tool-lead{color:#ffe2b0}
+.sampler-card .tool-cta{background:#ffb020}.sampler-card .tool-cta:hover{background:#ffd07a}
+.atlas-card .tool-kicker{color:#ffb49a;border-color:#ff9e7a77}
+.tool-copy{max-width:690px}.tool-copy h2{font-size:clamp(1.9rem,4.2vw,3.1rem);line-height:1.55;margin:12px 0 8px;color:#fff}
+.tool-lead{font-size:clamp(1.08rem,1.7vw,1.25rem);line-height:2.1;margin:0 0 16px}
+.synth-card .tool-lead{color:#a9e9f3}.atlas-card .tool-lead{color:#ffd3b6}
+.tool-copy>p:not(.tool-lead){color:#cdd7e4;margin:0 0 18px;max-width:60em}
+.tool-points{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 24px}
+.tool-points li{padding:2px 14px;border:1px solid #ffffff30;border-radius:99px;background:#ffffff0c;font-size:.92rem;font-weight:700}
+.tool-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.tool-cta{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:99px;color:#0b1020;font-weight:900;text-decoration:none;transition:translate .2s,background .2s}
+.synth-card .tool-cta{background:#00e5ff}.synth-card .tool-cta:hover{background:#ff2ea6;color:#fff}
+.atlas-card .tool-cta{background:#ff9e7a}.atlas-card .tool-cta:hover{background:#ffd3b6}
+.tool-cta:hover{translate:0 -2px}
+.tool-source{color:#cfdae6;text-underline-offset:5px;font-size:.94rem}
+.tool-art{margin:0;display:block;border-radius:18px;overflow:hidden;box-shadow:0 18px 40px -16px #000c;border:1px solid #ffffff22;transition:translate .3s var(--out)}
+.tool-art:hover{translate:0 -4px}.tool-art img{display:block;width:100%;height:auto}
+@media(max-width:800px){.tool-card{grid-template-columns:1fr}.tool-art{grid-row:1}.tool-feature{padding-bottom:44px}}
+
+
+.gravity-card{background:linear-gradient(125deg,#07060f,#120e26 58%,#241204)}
+.gravity-card .tool-kicker{color:#d3a8ff;border-color:#a855f777}.gravity-card .tool-lead{color:#e6d4ff}
+.gravity-card .tool-cta{background:#c084fc}.gravity-card .tool-cta:hover{background:#ffb020}
+.tool-card{border:1px solid #ffffff14}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<nav class="w top" aria-label="منوی اصلی"><a href="../" dir="ltr">AcidRiver</a><a href="../#projects">بازی‌ها و آزمایشگاه‌ها ←</a></nav>
+<main>
+<header class="intro w">
+<h1>سینث‌خانه</h1>
+<p>سه ساز باز که مستقیم در مرورگر اجرا می‌شوند؛ بدون نصب و بدون حساب کاربری. یکی را باز کن، پخش را بزن و بنواز.</p>
+<div class="jump"><a href="#chroma">کروما: طراحی صدا</a><a href="#sampler">SP-CHROMA: پد و ضرب</a><a href="#gravity">SP-GRAVITY: بیس و اجرا</a></div>
+</header>
+  <section class="tool-feature w" id="gravity" aria-labelledby="gravity-title">
+  <div class="tool-card gravity-card">
+    <div class="tool-copy">
+      <span class="tool-kicker">بیس و گرانش · SP-GRAVITY</span>
+      <h2 id="gravity-title">SP-GRAVITY؛ سینتِ بیسی که گرانش دارد</h2>
+      <p class="tool-lead">کره را در چاه گرانش بچرخان تا صدا سنگین و تاریک یا سبک و کیهانی شود؛ برای اجرای زنده در مهمانی ساخته شده.</p>
+      <p>شش مدل بیس، هشت بردار صدا، سکوئنسر ۱۶ گامه با درام، پد و داب دیلی. دکمه‌ی «سیاه‌چاله» را نگه دار تا میکس فرو بریزد و رها کن تا روی ضرب منفجر شود. خروجی WAV بگیر، الگو را به‌صورت MIDI به DAW ببر یا با یک لینک برای دیگران بفرست.</p>
+      <ul class="tool-points" aria-label="ویژگی‌ها"><li>۶ مدل بیس</li><li>۱۶ گام</li><li>سیاه‌چاله</li><li>ضبط WAV</li><li>خروجی MIDI</li><li>لینک اشتراک پچ</li><li>آفلاین (PWA)</li></ul>
+      <div class="tool-actions"><a class="tool-cta" href="https://thechurchofzacidriver.github.io/sp-gravity/">نواختن با SP-GRAVITY</a><a class="tool-source" href="https://github.com/thechurchofzacidriver/sp-gravity">کد و مستندات در GitHub</a></div>
+    </div>
+    <a class="tool-art" href="https://thechurchofzacidriver.github.io/sp-gravity/" tabindex="-1" aria-hidden="true"><img src="../assets/og-gravity.png" width="1200" height="630" alt="پیش‌نمایش سینت SP-GRAVITY"></a>
+  </div>
+</section>
+  <section class="tool-feature w" id="chroma" aria-labelledby="chroma-title">
+  <div class="tool-card synth-card">
+    <div class="tool-copy">
+      <span class="tool-kicker">ساز تعاملی · Chroma</span>
+      <h2 id="chroma-title">کروما؛ سینتی‌سایزر ترکیبی در مرورگر</h2>
+      <p class="tool-lead">یک ساز کامل با چهار موتور صدا، رشته‌ای از مدولاسیون و سکوئنسر ۳۲ قدمی؛ فقط یک صفحه، بدون نصب و بدون کتابخانه‌ی بیرونی.</p>
+      <p>موتور FM شش‌اپراتوره با دوازده الگوریتم، موتور مودال، ویوتیبل و آنالوگ، دو فیلتر، ماتریس مدولاسیون، آرپژیاتور و افکت‌های استریو در یک AudioWorklet اجرا می‌شود. با کیبورد، ماوس یا MIDI و MPE بنوازید، پچ بسازید و ضبط کنید.</p>
+      <ul class="tool-points" aria-label="ویژگی‌ها"><li>FM · Wavetable · Modal · Analog</li><li>سکوئنسر ۳۲ قدمی</li><li>۲۳ پچ آماده</li><li>درام‌کیت ۵ صدایی</li><li>MIDI و MPE</li><li>ضبط خروجی</li></ul>
+      <div class="tool-actions"><a class="tool-cta" href="https://thechurchofzacidriver.github.io/Hybrid-Web-Synthesizer/">نواختن با کروما</a><a class="tool-source" href="https://github.com/thechurchofzacidriver/Hybrid-Web-Synthesizer">کد و مستندات در GitHub</a></div>
+    </div>
+    <a class="tool-art" href="https://thechurchofzacidriver.github.io/Hybrid-Web-Synthesizer/" tabindex="-1" aria-hidden="true"><img src="../assets/og-synth.png" width="1200" height="630" loading="lazy" alt="پیش‌نمایش سینتی‌سایزر کروما"></a>
+  </div>
+</section>
+  <section class="tool-feature w" id="sampler" aria-labelledby="sampler-title">
+  <div class="tool-card sampler-card">
+    <div class="tool-copy">
+      <span class="tool-kicker">ساز اجرای زنده · SP-CHROMA DJS</span>
+      <h2 id="sampler-title">SP-CHROMA؛ سمپلر و درام‌ماشین برای اجرای زنده</h2>
+      <p class="tool-lead">شانزده پد، سکوئنسر و سینتِ بیس در یک صفحه؛ برای ساختن ضرب و عوض‌کردن حال‌وهوا وسط اجرا، بدون نصب.</p>
+      <p>الگوهای A تا D، چهار صحنه و ست‌های آماده برای House، Techno، Garage و Trap. تغییرها سر میزان اعمال می‌شوند؛ فیلتر و echo لحظه‌ای، قفل اجرا، MIDI Learn، tap tempo و ضبط اجرا هم دارد.</p>
+      <ul class="tool-points" aria-label="ویژگی‌ها"><li>۱۶ پد</li><li>Bass Synth</li><li>صحنه‌ها و ست آماده</li><li>افکت لحظه‌ای</li><li>MIDI</li><li>آفلاین (PWA)</li></ul>
+      <div class="tool-actions"><a class="tool-cta" href="https://thechurchofzacidriver.github.io/sp-chroma-djs/">اجرا با SP-CHROMA</a><a class="tool-source" href="https://github.com/thechurchofzacidriver/sp-chroma-djs">کد و مستندات در GitHub</a></div>
+    </div>
+    <a class="tool-art" href="https://thechurchofzacidriver.github.io/sp-chroma-djs/" tabindex="-1" aria-hidden="true"><img src="../assets/og-sampler.png" width="1200" height="630" loading="lazy" alt="پیش‌نمایش سمپلر SP-CHROMA DJS"></a>
+  </div>
+</section>
+</main>
+<footer><div class="w">AcidRiver · صدا با اولین لمس روشن می‌شود؛ هدفون یا اسپیکر بیس‌دار بهتر است.</div></footer>
+</body>
+</html>

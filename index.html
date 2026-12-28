@@ -413,20 +413,25 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 .tool-art:hover{translate:0 -4px}.tool-art img{display:block;width:100%;height:auto}
 @media(max-width:800px){.tool-card{grid-template-columns:1fr}.tool-art{grid-row:1}.tool-feature{padding-bottom:44px}}
 
+.synths-link{padding-bottom:62px}.synths-link a{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:26px clamp(22px,4vw,44px);border-radius:24px;text-decoration:none;color:#eaf2f7;background:linear-gradient(120deg,#06121a,#1a1030 55%,#26160a);border:1px solid #ffffff22;transition:translate .2s var(--out)}
+.synths-link a:hover{translate:0 -3px}.synths-link b{font-size:1.5rem}.synths-link span{color:#b9c4d6}
+.tabbar .tab-link{flex:none;display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:99px;border:1px dashed var(--mut);color:var(--ink);font-weight:800;text-decoration:none}
+@media(max-width:640px){.tabbar .tab-link{padding:0 10px;font-size:.8rem;min-height:44px}}
 </style>
+<script>/* نشانی‌های قدیمی کارت‌های ساز */if(/^#(chroma|sampler|gravity)$/.test(location.hash))location.replace('synths/'+location.hash)</script>
 <script type="application/ld+json" data-seo="1">{"@context":"https://schema.org","@type":"WebSite","name":"AcidRiver","url":"https://thechurchofzacidriver.github.io/","inLanguage":"fa","author":{"@type":"Person","name":"AcidRiver","url":"https://github.com/thechurchofzacidriver"}}</script><script type="application/ld+json" data-seo="1">{"@context":"https://schema.org","@type":"CollectionPage","name":"کتاب‌ها","url":"https://thechurchofzacidriver.github.io/","inLanguage":"fa","description":"پژوهش‌های تطبیقی به فارسی، با ارجاع به منبع.","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Book","name":"نابرابری، زمین، مسکن، مالیات","url":"https://thechurchofzacidriver.github.io/inequality-book/","inLanguage":"fa","author":{"@type":"Person","name":"AcidRiver","url":"https://github.com/thechurchofzacidriver"}}},{"@type":"ListItem","position":2,"item":{"@type":"Book","name":"سرمایه‌گذاری خارجی و امنیت ملی: چین و آمریکا","url":"https://thechurchofzacidriver.github.io/china-us-fdi-booklet/book/","inLanguage":"fa","author":{"@type":"Person","name":"AcidRiver","url":"https://github.com/thechurchofzacidriver"}}},{"@type":"ListItem","position":3,"item":{"@type":"Book","name":"آموزش؛ حق یا امتیاز؟","url":"https://thechurchofzacidriver.github.io/china-edu-justice/","inLanguage":"fa","author":{"@type":"Person","name":"AcidRiver","url":"https://github.com/thechurchofzacidriver"}}},{"@type":"ListItem","position":4,"item":{"@type":"Book","name":"زبانِ رهایی","url":"https://thechurchofzacidriver.github.io/zaban-e-rahaei/","inLanguage":"fa","author":{"@type":"Person","name":"محمد رودگلی"},"description":"تبارشناسیِ واقع‌گراییِ سیاسی در الهیاتِ انقلابیِ امام خمینی"}}]}}</script><script type="application/ld+json" data-seo="1">{"@context":"https://schema.org","@type":"Person","name":"AcidRiver","url":"https://thechurchofzacidriver.github.io/","sameAs":["https://github.com/thechurchofzacidriver"]}</script></head>
 <body>
 <a class="skip" href="#books">رفتن به محتوا</a>
 <nav class="topnav" aria-label="منوی اصلی"><div class="w"><a class="mark" href="#" aria-label="AcidRiver، بالای صفحه"><i aria-hidden="true"></i>AcidRiver</a>
-<ul><li><a href="#books">کتاب‌ها</a></li><li><a href="#projects">بازی‌ها و آزمایشگاه‌ها</a></li><li><a href="#trust">روش راستی‌آزمایی</a></li><li><a href="#skills">اسکیل‌ها</a></li><li><a href="method/">روش</a></li><li><a class="gh" href="https://github.com/thechurchofzacidriver">GitHub</a></li></ul></div></nav>
+<ul><li><a href="#books">کتاب‌ها</a></li><li><a href="#projects">بازی‌ها و آزمایشگاه‌ها</a></li><li><a href="synths/">سینث‌ها</a></li><li><a href="#trust">روش راستی‌آزمایی</a></li><li><a href="#skills">اسکیل‌ها</a></li><li><a href="method/">روش</a></li><li><a class="gh" href="https://github.com/thechurchofzacidriver">GitHub</a></li></ul></div></nav>
 <header class="hero">
 
 <div class="w hw">
 <div>
 <h1>پژوهش، ابزار، آزمایش</h1>
 <p class="lead">AcidRiver جایی است برای کتاب‌های پژوهشیِ مستند، آزمایشگاه‌های تعاملی و ابزارهای باز؛ برای خواندن، آزمودن، نقد کردن و ادامه دادن.</p>
-<div class="hero-actions" aria-label="مسیرهای اصلی"><a href="#books">کتاب‌ها</a><a href="#projects">بازی‌ها و آزمایشگاه‌ها</a><a href="#crit">نقد و گزارش خطا</a></div>
-<ul class="hero-stats" aria-label="در یک نگاه"><li><b data-count="4">۴</b><span>کتاب باز</span></li><li><b data-count="8">۸</b><span>اسکیل Claude</span></li><li><b data-count="6">۶</b><span>بازی و ابزار</span></li></ul>
+<div class="hero-actions" aria-label="مسیرهای اصلی"><a href="#books">کتاب‌ها</a><a href="#projects">بازی‌ها و آزمایشگاه‌ها</a><a href="synths/">سینث‌ها</a><a href="#crit">نقد و گزارش خطا</a></div>
+<ul class="hero-stats" aria-label="در یک نگاه"><li><b data-count="4">۴</b><span>کتاب باز</span></li><li><b data-count="8">۸</b><span>اسکیل Claude</span></li><li><b data-count="7">۷</b><span>بازی و ابزار</span></li></ul>
 </div>
 <div class="stage"></div>
 </div>
@@ -601,6 +606,8 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
 </optgroup>
 <optgroup label="بازی‌ها و ابزارها">
 <option value="https://github.com/thechurchofzacidriver/Hybrid-Web-Synthesizer/issues">کروما؛ سینتی‌سایزر</option>
+<option value="https://github.com/thechurchofzacidriver/sp-chroma-djs/issues">SP-CHROMA؛ سمپلر</option>
+<option value="https://github.com/thechurchofzacidriver/sp-gravity/issues">SP-GRAVITY؛ سینت بیس</option>
 <option value="https://github.com/thechurchofzacidriver/Atlas-az-no/issues">اطلس از نو</option>
 <option value="https://github.com/thechurchofzacidriver/voxel-studio/issues">Voxel Studio</option>
 <option value="https://github.com/thechurchofzacidriver/trilab-3d/issues">پدیدار؛ TriLab 3D</option>
@@ -664,32 +671,7 @@ h1{font-size:clamp(3.4rem,17vw,5rem)}.s1{width:112vw;left:-30vw;top:4%}.s3{right
     </div>
   </div>
 </section>
-  <section class="tool-feature w" id="chroma" aria-labelledby="chroma-title" data-reveal>
-  <div class="tool-card synth-card">
-    <div class="tool-copy">
-      <span class="tool-kicker">ساز تعاملی · Chroma</span>
-      <h2 id="chroma-title">کروما؛ سینتی‌سایزر ترکیبی در مرورگر</h2>
-      <p class="tool-lead">یک ساز کامل با چهار موتور صدا، رشته‌ای از مدولاسیون و سکوئنسر ۳۲ قدمی؛ فقط یک صفحه، بدون نصب و بدون کتابخانه‌ی بیرونی.</p>
-      <p>موتور FM شش‌اپراتوره با دوازده الگوریتم، موتور مودال، ویوتیبل و آنالوگ، دو فیلتر، ماتریس مدولاسیون، آرپژیاتور و افکت‌های استریو در یک AudioWorklet اجرا می‌شود. با کیبورد، ماوس یا MIDI و MPE بنوازید، پچ بسازید و ضبط کنید.</p>
-      <ul class="tool-points" aria-label="ویژگی‌ها"><li>FM · Wavetable · Modal · Analog</li><li>سکوئنسر ۳۲ قدمی</li><li>۲۳ پچ آماده</li><li>درام‌کیت ۵ صدایی</li><li>MIDI و MPE</li><li>ضبط خروجی</li></ul>
-      <div class="tool-actions"><a class="tool-cta" href="https://thechurchofzacidriver.github.io/Hybrid-Web-Synthesizer/">نواختن با کروما</a><a class="tool-source" href="https://github.com/thechurchofzacidriver/Hybrid-Web-Synthesizer">کد و مستندات در GitHub</a></div>
-    </div>
-    <a class="tool-art" href="https://thechurchofzacidriver.github.io/Hybrid-Web-Synthesizer/" tabindex="-1" aria-hidden="true"><img src="assets/og-synth.png" width="1200" height="630" loading="lazy" alt="پیش‌نمایش سینتی‌سایزر کروما"></a>
-  </div>
-</section>
-  <section class="tool-feature w" id="sampler" aria-labelledby="sampler-title" data-reveal>
-  <div class="tool-card sampler-card">
-    <div class="tool-copy">
-      <span class="tool-kicker">ساز اجرای زنده · SP-CHROMA DJS</span>
-      <h2 id="sampler-title">SP-CHROMA؛ سمپلر و درام‌ماشین برای اجرای زنده</h2>
-      <p class="tool-lead">شانزده پد، سکوئنسر و سینتِ بیس در یک صفحه؛ برای ساختن ضرب و عوض‌کردن حال‌وهوا وسط اجرا، بدون نصب.</p>
-      <p>الگوهای A تا D، چهار صحنه و ست‌های آماده برای House، Techno، Garage و Trap. تغییرها سر میزان اعمال می‌شوند؛ فیلتر و echo لحظه‌ای، قفل اجرا، MIDI Learn، tap tempo و ضبط اجرا هم دارد.</p>
-      <ul class="tool-points" aria-label="ویژگی‌ها"><li>۱۶ پد</li><li>Bass Synth</li><li>صحنه‌ها و ست آماده</li><li>افکت لحظه‌ای</li><li>MIDI</li><li>آفلاین (PWA)</li></ul>
-      <div class="tool-actions"><a class="tool-cta" href="https://thechurchofzacidriver.github.io/sp-chroma-djs/">اجرا با SP-CHROMA</a><a class="tool-source" href="https://github.com/thechurchofzacidriver/sp-chroma-djs">کد و مستندات در GitHub</a></div>
-    </div>
-    <a class="tool-art" href="https://thechurchofzacidriver.github.io/sp-chroma-djs/" tabindex="-1" aria-hidden="true"><img src="assets/og-sampler.png" width="1200" height="630" loading="lazy" alt="پیش‌نمایش سمپلر SP-CHROMA DJS"></a>
-  </div>
-</section>
+  <div class="w synths-link" data-reveal><a href="synths/"><b>سینث‌خانه ←</b><span>کروما، SP-CHROMA و SP-GRAVITY حالا صفحه‌ی خودشان را دارند.</span></a></div>
   <section class="tool-feature w" id="atlas" aria-labelledby="atlas-title" data-reveal>
   <div class="tool-card atlas-card">
     <div class="tool-copy">
@@ -833,6 +815,7 @@ if(!calm.matches){
   const list=$('[role=tablist]',bar);
   const tabs=panels.map(p=>{const b=el('','','button');b.type='button';b.role='tab';b.id='t-'+p.id;b.textContent=p.dataset.label;
     b.setAttribute('aria-controls',p.id);p.setAttribute('role','tabpanel');p.setAttribute('aria-labelledby',b.id);list.append(b);return b});
+  const sl=el('tab-link','سینث‌ها ←','a');sl.href='synths/';list.append(sl);
   main.prepend(bar);
   const show=p=>{panels.forEach((q,i)=>{const on=q===p;q.classList.toggle('on',on);tabs[i].setAttribute('aria-selected',on);tabs[i].tabIndex=on?0:-1;if(on){const t=tabs[i],r=t.getBoundingClientRect(),c=list.getBoundingClientRect();list.scrollLeft+=r.left+r.width/2-(c.left+c.width/2)}})};
   const go=(id,push)=>{
