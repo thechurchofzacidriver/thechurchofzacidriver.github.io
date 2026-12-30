@@ -84,7 +84,7 @@ footer{border-top:1px solid #ffffff18;padding-block:24px 40px;color:#8b95aa;font
 <h1>خالتوریا</h1>
 <p><b>خیالش آرتوریایی، اجرایش خالتوری.</b></p>
 <p>پنج ساز باز که مستقیم در مرورگر اجرا می‌شوند؛ بدون نصب و بدون حساب کاربری. یکی را باز کن، پخش را بزن و بنواز.</p>
-<div class="jump"><a href="#trinity">TRINITY: پد و میکس</a><a href="#vox">SP-VOX: صدا و ووکودر</a><a href="#chroma">کروما: طراحی صدا</a><a href="#sampler">SP-CHROMA: پد و ضرب</a><a href="#gravity">SP-GRAVITY: بیس و اجرا</a></div>
+<div class="jump"><a href="#scores">کارنامه</a><a href="#trinity">TRINITY: پد و میکس</a><a href="#vox">SP-VOX: صدا و ووکودر</a><a href="#chroma">کروما: طراحی صدا</a><a href="#sampler">SP-CHROMA: پد و ضرب</a><a href="#gravity">SP-GRAVITY: بیس و اجرا</a></div>
 </header>
   <section class="tool-feature w" id="trinity" aria-labelledby="trinity-title">
   <div class="tool-card trinity-card">
@@ -152,6 +152,39 @@ footer{border-top:1px solid #ffffff18;padding-block:24px 40px;color:#8b95aa;font
   </div>
 </section>
 </main>
+<section id="scores" aria-labelledby="sc-h">
+<style>
+#scores{margin:32px 0;padding:20px;border-radius:18px;background:#05070d;border:1px solid #ffffff24;color:#eaf2f7;scroll-margin-top:16px}
+#scores h2{margin:0 0 4px}#scores p{margin:4px 0;color:#9fb0c2;font-size:.9rem}
+.sc-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+.sc-tabs button{font:inherit;font-size:.85rem;cursor:pointer;background:#111a28;color:#cfe;border:1px solid #ffffff2e;border-radius:6px;padding:4px 10px}
+.sc-tabs button[aria-pressed=true]{background:#eaf2f7;color:#05070d}
+.sc-screen{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(6px,2vw,22px);direction:ltr;padding:14px 8px 10px;border-radius:10px;background:radial-gradient(#ffffff0d 1px,transparent 1px) 0 0/8px 8px,#020409}
+.sc-col{display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;color:var(--c);min-width:0}
+.sc-col output{font:700 1.5rem ui-monospace,monospace;text-shadow:0 0 12px var(--c)}
+.sc-col b{font:700 clamp(.56rem,2.2vw,.85rem) ui-monospace,monospace;white-space:nowrap}
+.sc-led{position:relative;width:100%;max-width:64px;height:220px;background:repeating-linear-gradient(to top,#ffffff12 0 18px,transparent 18px 22px)}
+.sc-led::after{content:"";position:absolute;inset:auto 0 0;height:calc(var(--v)*22px);background:repeating-linear-gradient(to top,var(--c) 0 18px,transparent 18px 22px);filter:drop-shadow(0 0 6px var(--c));transition:height .5s steps(10)}
+#scores details{margin-top:12px}#scores table{width:100%;border-collapse:collapse;font-size:.75rem;text-align:center}#scores td,#scores th{border:1px solid #ffffff1f;padding:3px}
+.sc-wrap{overflow-x:auto}
+@media(prefers-reduced-motion:reduce){.sc-led::after{transition:none}}
+</style>
+<h2 id="sc-h">کارنامه‌ی خالتوریا</h2>
+<p>نمره از ۱۰، بر پایه‌ی بررسی کد و امکانات؛ آزمون شنیداری نیست.</p>
+<div class="sc-tabs" role="group" aria-label="معیار"><button type="button" aria-pressed="true" data-c="-1">کلی</button><button type="button" aria-pressed="false" data-c="0">عمق سنتز</button><button type="button" aria-pressed="false" data-c="1">کیفیت مسیر صدا</button><button type="button" aria-pressed="false" data-c="2">اجرای زنده</button><button type="button" aria-pressed="false" data-c="3">سکوئنسر و ریتم</button><button type="button" aria-pressed="false" data-c="4">سمپل و ورودی</button><button type="button" aria-pressed="false" data-c="5">MIDI و خروجی</button><button type="button" aria-pressed="false" data-c="6">راهنما و آسانی</button></div>
+<div class="sc-screen"><a class="sc-col" href="#sampler" style="--c:#ffb020" data-v="[7, 7, 10, 9, 9, 9, 8]" data-a="8.4"><output>۸٫۴</output><span class="sc-led" style="--v:8.4"></span><b dir="ltr">SP-CHROMA</b></a><a class="sc-col" href="#chroma" style="--c:#00e5ff" data-v="[10, 9, 7, 7, 2, 9, 8]" data-a="7.4"><output>۷٫۴</output><span class="sc-led" style="--v:7.4"></span><b dir="ltr">CHROMA</b></a><a class="sc-col" href="#trinity" style="--c:#e86f51" data-v="[6, 7, 8, 9, 8, 6, 7]" data-a="7.3"><output>۷٫۳</output><span class="sc-led" style="--v:7.3"></span><b dir="ltr">TRINITY</b></a><a class="sc-col" href="#vox" style="--c:#ff6b9a" data-v="[8, 9, 7, 3, 6, 7, 8]" data-a="6.9"><output>۶٫۹</output><span class="sc-led" style="--v:6.9"></span><b dir="ltr">SP-VOX</b></a><a class="sc-col" href="#gravity" style="--c:#b98cff" data-v="[6, 8, 8, 7, 1, 8, 6]" data-a="6.3"><output>۶٫۳</output><span class="sc-led" style="--v:6.3"></span><b dir="ltr">SP-GRAVITY</b></a></div>
+<details><summary>جدول کامل امتیازها</summary><div class="sc-wrap"><table><tr><th>معیار</th><th dir="ltr">SP-CHROMA</th><th dir="ltr">CHROMA</th><th dir="ltr">TRINITY</th><th dir="ltr">SP-VOX</th><th dir="ltr">SP-GRAVITY</th></tr><tr><th>عمق سنتز</th><td>۷</td><td>۱۰</td><td>۶</td><td>۸</td><td>۶</td></tr><tr><th>کیفیت مسیر صدا</th><td>۷</td><td>۹</td><td>۷</td><td>۹</td><td>۸</td></tr><tr><th>اجرای زنده</th><td>۱۰</td><td>۷</td><td>۸</td><td>۷</td><td>۸</td></tr><tr><th>سکوئنسر و ریتم</th><td>۹</td><td>۷</td><td>۹</td><td>۳</td><td>۷</td></tr><tr><th>سمپل و ورودی</th><td>۹</td><td>۲</td><td>۸</td><td>۶</td><td>۱</td></tr><tr><th>MIDI و خروجی</th><td>۹</td><td>۹</td><td>۶</td><td>۷</td><td>۸</td></tr><tr><th>راهنما و آسانی</th><td>۸</td><td>۸</td><td>۷</td><td>۸</td><td>۶</td></tr><tr><th>میانگین</th><td>۸٫۴</td><td>۷٫۴</td><td>۷٫۳</td><td>۶٫۹</td><td>۶٫۳</td></tr></table></div></details>
+<script>
+document.querySelector('#scores .sc-tabs').addEventListener('click',function(e){
+ var t=e.target.closest('button');if(!t)return;var c=+t.dataset.c;
+ this.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b===t)});
+ document.querySelectorAll('#scores .sc-col').forEach(function(a){
+  var v=c<0?+a.dataset.a:JSON.parse(a.dataset.v)[c];
+  a.querySelector('.sc-led').style.setProperty('--v',v);
+  a.querySelector('output').textContent=v.toLocaleString('fa-IR');});
+});
+</script>
+</section>
 <footer><div class="w">AcidRiver · صدا با اولین لمس روشن می‌شود؛ هدفون یا اسپیکر بیس‌دار بهتر است.</div></footer>
 </body>
 </html>
