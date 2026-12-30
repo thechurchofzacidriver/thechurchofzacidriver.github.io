@@ -5,17 +5,17 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0F1722">
 <title>سینث‌خانه · AcidRiver</title>
-<meta name="description" content="کروما، SP-CHROMA و SP-GRAVITY: سینتی‌سایزر، سمپلر و سینتِ بیس برای نواختن و اجرای زنده در مرورگر، بدون نصب.">
+<meta name="description" content="SP-VOX، کروما، SP-CHROMA و SP-GRAVITY: ووکودر، سینتی‌سایزر، سمپلر و سینتِ بیس برای نواختن و اجرای زنده در مرورگر، بدون نصب.">
 <link rel="canonical" href="https://thechurchofzacidriver.github.io/synths/">
 <meta property="og:type" content="website"><meta property="og:locale" content="fa_IR"><meta property="og:site_name" content="AcidRiver">
-<meta property="og:title" content="سینث‌خانه · سه ساز باز در مرورگر">
-<meta property="og:description" content="کروما، SP-CHROMA و SP-GRAVITY: سینتی‌سایزر، سمپلر و سینتِ بیس برای نواختن و اجرای زنده در مرورگر، بدون نصب.">
+<meta property="og:title" content="سینث‌خانه · چهار ساز باز در مرورگر">
+<meta property="og:description" content="SP-VOX، کروما، SP-CHROMA و SP-GRAVITY: ووکودر، سینتی‌سایزر، سمپلر و سینتِ بیس برای نواختن و اجرای زنده در مرورگر، بدون نصب.">
 <meta property="og:url" content="https://thechurchofzacidriver.github.io/synths/">
-<meta property="og:image" content="https://thechurchofzacidriver.github.io/assets/og-synths.png">
+<meta property="og:image" content="https://thechurchofzacidriver.github.io/assets/og-synths.png?v=2">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="سینث‌خانه · سه ساز باز در مرورگر"><meta name="twitter:description" content="کروما، SP-CHROMA و SP-GRAVITY: سینتی‌سایزر، سمپلر و سینتِ بیس برای نواختن و اجرای زنده در مرورگر، بدون نصب.">
-<meta name="twitter:image" content="https://thechurchofzacidriver.github.io/assets/og-synths.png">
+<meta name="twitter:title" content="سینث‌خانه · چهار ساز باز در مرورگر"><meta name="twitter:description" content="SP-VOX، کروما، SP-CHROMA و SP-GRAVITY: ووکودر، سینتی‌سایزر، سمپلر و سینتِ بیس برای نواختن و اجرای زنده در مرورگر، بدون نصب.">
+<meta name="twitter:image" content="https://thechurchofzacidriver.github.io/assets/og-synths.png?v=2">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Cpath d=%27M16 2a14 14 0 1 1-14 14A14 14 0 0 1 16 2z%27 fill=%27%23CF4452%27/%3E%3Cpath d=%27M2 16A14 14 0 0 1 16 2v14z%27 fill=%27%23F1D273%27/%3E%3C/svg%3E">
 <link rel="preload" href="../assets/vazirmatn.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -67,6 +67,9 @@ footer{border-top:1px solid #ffffff18;padding-block:24px 40px;color:#8b95aa;font
 .gravity-card{background:linear-gradient(125deg,#07060f,#120e26 58%,#241204)}
 .gravity-card .tool-kicker{color:#d3a8ff;border-color:#a855f777}.gravity-card .tool-lead{color:#e6d4ff}
 .gravity-card .tool-cta{background:#c084fc}.gravity-card .tool-cta:hover{background:#ffb020}
+.vox-card{background:linear-gradient(125deg,#09070b,#1a0f16 58%,#2a1508)}
+.vox-card .tool-kicker{color:#ffa1ab;border-color:#ff6b7a77}.vox-card .tool-lead{color:#ffd9b0}
+.vox-card .tool-cta{background:#ff6b7a}.vox-card .tool-cta:hover{background:#ffd692}
 .tool-card{border:1px solid #ffffff14}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
@@ -76,9 +79,22 @@ footer{border-top:1px solid #ffffff18;padding-block:24px 40px;color:#8b95aa;font
 <main>
 <header class="intro w">
 <h1>سینث‌خانه</h1>
-<p>سه ساز باز که مستقیم در مرورگر اجرا می‌شوند؛ بدون نصب و بدون حساب کاربری. یکی را باز کن، پخش را بزن و بنواز.</p>
-<div class="jump"><a href="#chroma">کروما: طراحی صدا</a><a href="#sampler">SP-CHROMA: پد و ضرب</a><a href="#gravity">SP-GRAVITY: بیس و اجرا</a></div>
+<p>چهار ساز باز که مستقیم در مرورگر اجرا می‌شوند؛ بدون نصب و بدون حساب کاربری. یکی را باز کن، پخش را بزن و بنواز.</p>
+<div class="jump"><a href="#vox">SP-VOX: صدا و ووکودر</a><a href="#chroma">کروما: طراحی صدا</a><a href="#sampler">SP-CHROMA: پد و ضرب</a><a href="#gravity">SP-GRAVITY: بیس و اجرا</a></div>
 </header>
+  <section class="tool-feature w" id="vox" aria-labelledby="vox-title">
+  <div class="tool-card vox-card">
+    <div class="tool-copy">
+      <span class="tool-kicker">ووکودر و صدا · SP-VOX</span>
+      <h2 id="vox-title">SP-VOX؛ صدایت را به ساز تبدیل کن</h2>
+      <p class="tool-lead">حرف بزن، آکورد بگیر و بگذار سینت با صدای تو بخواند. میکروفون نداری؟ جمله را فینگلیش تایپ کن.</p>
+      <p>ووکودر ۱۶، ۲۴ یا ۳۲ باندی، کوک سخت، هارمونی، فیلتر و آرپژیاتور، سکوئنسر ۱۶ گامه، درام و پدهای اجرای زنده. ضبط صدا، فایل صوتی یا میکروفون زنده را ورودی بده و خروجی WAV بگیر.</p>
+      <ul class="tool-points" aria-label="ویژگی‌ها"><li>ووکودر تا ۳۲ باند</li><li>کوک سخت و هارمونی</li><li>تایپ کن تا بخواند</li><li>۴۰ پری‌ست</li><li>MIDI</li><li>ضبط WAV</li><li>آفلاین (PWA)</li></ul>
+      <div class="tool-actions"><a class="tool-cta" href="https://thechurchofzacidriver.github.io/sp-vox/">نواختن با SP-VOX</a><a class="tool-source" href="https://thechurchofzacidriver.github.io/sp-vox/guide.html">راهنمای فارسی</a><a class="tool-source" href="https://github.com/thechurchofzacidriver/sp-vox">کد در GitHub</a></div>
+    </div>
+    <a class="tool-art" href="https://thechurchofzacidriver.github.io/sp-vox/" tabindex="-1" aria-hidden="true"><img src="../assets/og-vox.png" width="1200" height="630" alt="پیش‌نمایش ووکودر SP-VOX"></a>
+  </div>
+</section>
   <section class="tool-feature w" id="gravity" aria-labelledby="gravity-title">
   <div class="tool-card gravity-card">
     <div class="tool-copy">
@@ -89,7 +105,7 @@ footer{border-top:1px solid #ffffff18;padding-block:24px 40px;color:#8b95aa;font
       <ul class="tool-points" aria-label="ویژگی‌ها"><li>۶ مدل بیس</li><li>۱۶ گام</li><li>سیاه‌چاله</li><li>ضبط WAV</li><li>خروجی MIDI</li><li>لینک اشتراک پچ</li><li>آفلاین (PWA)</li></ul>
       <div class="tool-actions"><a class="tool-cta" href="https://thechurchofzacidriver.github.io/sp-gravity/">نواختن با SP-GRAVITY</a><a class="tool-source" href="https://github.com/thechurchofzacidriver/sp-gravity">کد و مستندات در GitHub</a></div>
     </div>
-    <a class="tool-art" href="https://thechurchofzacidriver.github.io/sp-gravity/" tabindex="-1" aria-hidden="true"><img src="../assets/og-gravity.png" width="1200" height="630" alt="پیش‌نمایش سینت SP-GRAVITY"></a>
+    <a class="tool-art" href="https://thechurchofzacidriver.github.io/sp-gravity/" tabindex="-1" aria-hidden="true"><img src="../assets/og-gravity.png" width="1200" height="630" alt="پیش‌نمایش سینت SP-GRAVITY" loading="lazy"></a>
   </div>
 </section>
   <section class="tool-feature w" id="chroma" aria-labelledby="chroma-title">
