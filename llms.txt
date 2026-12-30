@@ -12,7 +12,8 @@
 - [پدیدار · TriLab 3D](https://thechurchofzacidriver.github.io/trilab-3d/): آزمایشگاه سه‌بعدی ریاضی، فیزیک، شیمی و نجوم با درس فارسی و انگلیسی. Interactive 3D math, physics, chemistry and astronomy lab. Source: https://github.com/thechurchofzacidriver/trilab-3d
 
 ## ابزارها / Tools
-- [سینث‌خانه](https://thechurchofzacidriver.github.io/synths/): صفحهٔ هر چهار ساز وب. All four web synths.
+- [سینث‌خانه](https://thechurchofzacidriver.github.io/synths/): صفحهٔ هر پنج ساز وب. All five web synths.
+- [TRINITY MONOLITH](https://thechurchofzacidriver.github.io/trinity-monolith/): گروو‌باکس، پد و میکسر چهارکاناله برای اجرای زنده. Live browser groovebox and mixer. Source: https://github.com/thechurchofzacidriver/trinity-monolith
 - [SP-VOX](https://thechurchofzacidriver.github.io/sp-vox/): ووکودر و سینتِ صدا برای اجرای زنده. Browser vocoder and vocal synth (PWA). Source: https://github.com/thechurchofzacidriver/sp-vox
 - [SP-GRAVITY](https://thechurchofzacidriver.github.io/sp-gravity/): سینتِ بیس گرانشی برای اجرای زنده. Live bass synth with gravity controls (PWA). Source: https://github.com/thechurchofzacidriver/sp-gravity
 - [Chroma · سینتی‌سایزر ترکیبی](https://thechurchofzacidriver.github.io/Hybrid-Web-Synthesizer/): FM، ویوتیبل، مودال و آنالوگ با سکوئنسر ۳۲ قدمی، در مرورگر. Zero-dependency hybrid web synthesizer. Source: https://github.com/thechurchofzacidriver/Hybrid-Web-Synthesizer
